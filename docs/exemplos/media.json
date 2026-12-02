@@ -1,0 +1,37 @@
+{
+  "gallerySettings": {
+    "cover": null
+  },
+  "gallery": [
+    {
+      "title": "Montagem da exposição",
+      "description": "Preparação dos materiais da equipe.",
+      "caption": "Registro da montagem do projeto.",
+      "alt": "Materiais organizados durante a preparação",
+      "src": "assets/images/galeria/montagem.jpg",
+      "category": "Preparação",
+      "date": "03/12/2026",
+      "credit": {
+        "name": "Equipe da mostra",
+        "license": "Registro próprio"
+      },
+      "order": 1,
+      "published": true,
+      "aspectRatio": "4:3",
+      "fit": "cover",
+      "position": "50% 35%",
+      "zoom": 1.2
+    }
+  ],
+  "videos": [
+    {
+      "title": "Apresentação do projeto",
+      "description": "Registro audiovisual da feira.",
+      "src": "assets/videos/apresentacao.mp4",
+      "poster": "assets/images/galeria/capa-video.jpg",
+      "mimeType": "video/mp4",
+      "order": 1,
+      "published": true
+    }
+  ]
+}

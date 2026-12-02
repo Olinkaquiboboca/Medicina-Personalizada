@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="t d">
+<title id="t">DNA, RNA e proteína</title><desc id="d">Três leituras da mesma informação</desc>
+
+<style>
+  .t { font-family: 'Instrument Sans', sans-serif; }
+  .num { font: 700 20px 'Instrument Sans', sans-serif; fill: #B84A2F; }
+  .h { font: 600 27px 'Instrument Sans', sans-serif; fill: #102A24; }
+  .s { font: 400 18px 'Instrument Sans', sans-serif; fill: #55655E; }
+  .scale { font: 600 16px 'Instrument Sans', sans-serif; fill: #14503F; }
+  .step { fill: #FBF8EF; stroke: #D5D8C9; stroke-width: 1.5; }
+  .line { stroke: #14503F; stroke-width: 2; fill: none; }
+  .accent { stroke: #B84A2F; stroke-width: 3; fill: none; }
+</style>
+
+<rect width="1000" height="460" fill="#F4F0E4"/>
+<path d="M0 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M40 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M80 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M120 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M160 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M200 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M240 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M280 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M320 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M360 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M400 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M440 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M480 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M520 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M560 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M600 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M640 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M680 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M720 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M760 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M800 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M840 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M880 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M920 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M960 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 0H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 40H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 80H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 120H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 160H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 200H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 240H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 280H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 320H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 360H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 400H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 440H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<text x="40" y="58" class="s" style="font-size:16px;letter-spacing:.08em">Três leituras da mesma informação</text>
+<text x="40" y="108" class="h" style="font-size:38px">DNA, RNA e proteína</text>
+<rect x="40.0" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="56.0" y="180" class="num">01</text>
+<path d="M112.0 198q36 22 0 44M148.0 198q-36 22 0 44" class="line"/><path d="M119.0 208h22M119.0 220h22M119.0 232h22" stroke="#B84A2F" stroke-width="2"/>
+<text x="130.0" y="298" text-anchor="middle" class="h" style="font-size:21px">DNA</text>
+<text x="130.0" y="324" text-anchor="middle" class="s" style="font-size:15px">sequência de bases</text>
+<path d="M226.0 250h54.66666666666667" stroke="#14503F" stroke-width="2"/><path d="M272.6666666666667 245l8 5-8 5" fill="#14503F"/>
+<rect x="286.6666666666667" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="302.6666666666667" y="180" class="num">02</text>
+<path d="M356.6666666666667 238q40-36 40-36" class="line"/><path d="M366.6666666666667 228l8-8M376.6666666666667 219l8-8" class="accent"/>
+<text x="376.6666666666667" y="298" text-anchor="middle" class="h" style="font-size:21px">Transcrição</text>
+<text x="376.6666666666667" y="324" text-anchor="middle" class="s" style="font-size:15px">RNA mensageiro</text>
+<path d="M472.6666666666667 250h54.66666666666667" stroke="#14503F" stroke-width="2"/><path d="M519.3333333333334 245l8 5-8 5" fill="#14503F"/>
+<rect x="533.3333333333334" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="549.3333333333334" y="180" class="num">03</text>
+<path d="M603.3333333333334 228q10-26 20-6t20-6" class="line"/><circle cx="605.3333333333334" cy="228" r="4" fill="#B84A2F"/><circle cx="641.3333333333334" cy="216" r="4" fill="#C98A3C"/>
+<text x="623.3333333333334" y="298" text-anchor="middle" class="h" style="font-size:21px">Tradução</text>
+<text x="623.3333333333334" y="324" text-anchor="middle" class="s" style="font-size:15px">códons e aminoácidos</text>
+<path d="M719.3333333333334 250h54.66666666666667" stroke="#14503F" stroke-width="2"/><path d="M766.0 245l8 5-8 5" fill="#14503F"/>
+<rect x="780.0" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="796.0" y="180" class="num">04</text>
+<path d="M850.0 228q10-26 20-6t20-6" class="line"/><circle cx="852.0" cy="228" r="4" fill="#B84A2F"/><circle cx="888.0" cy="216" r="4" fill="#C98A3C"/>
+<text x="870.0" y="298" text-anchor="middle" class="h" style="font-size:21px">Proteína</text>
+<text x="870.0" y="324" text-anchor="middle" class="s" style="font-size:15px">forma e função</text>
+<path d="M40 416H960" stroke="#14503F" stroke-width="1.5"/>
+<text x="40" y="444" class="s" style="font-size:14px">Prancha didática do projeto · sem escala · leia os rótulos na ordem numerada</text>
+</svg>

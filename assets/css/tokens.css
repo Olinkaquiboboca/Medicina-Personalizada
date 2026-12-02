@@ -1,0 +1,36 @@
+/* M1 — Museu da Vida. Public theme contract: six variables are overridden by editor-content.json. */
+:root {
+  --paper: #F7F5EE;
+  --ink: #142D28;
+  --green: #154D40;
+  --green-2: #276B56;
+  --sage: #DCE9D1;
+  --mint: #DCE9D1;
+  --paper-deep: #EFEEE5;
+  --white: #FFFFFF;
+  --muted: #52635C;
+  --sage-2: #EEF2E9;
+  --gold: #82501C;
+  --amber: #C88945;
+  --line: #D9E0D6;
+  --focus: #276B56;
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-lg: 16px;
+  --shadow: 0 8px 24px rgb(20 45 40 / 5%);
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --serif: Georgia, 'Noto Serif', 'Times New Roman', serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --content-max: 1264px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --motion-fast: 140ms;
+  --motion-normal: 200ms;
+  --ease: cubic-bezier(.2,.7,.2,1);
+}

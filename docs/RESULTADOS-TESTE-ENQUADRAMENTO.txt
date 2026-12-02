@@ -1,0 +1,100 @@
+PASS original 30 cards
+PASS original ratio and fit
+PASS 15 existing photos
+PASS 1440px team 0 ratio (281x281)
+PASS 1440px team 0 fit/position/zoom
+PASS 1440px team 1 ratio (281x500)
+PASS 1440px team 1 fit/position/zoom
+PASS 1440px team 2 ratio (281x158)
+PASS 1440px team 2 fit/position/zoom
+PASS 1440px team 3 ratio (281x394)
+PASS 1440px team 3 fit/position/zoom
+PASS 1440px team 4 ratio (281x225)
+PASS 1440px team 4 fit/position/zoom
+PASS 1440px team 5 ratio (281x211)
+PASS 1440px team 5 fit/position/zoom
+PASS 1440px team 6 ratio (281x281)
+PASS 1440px invalid fallback
+PASS 1440px team 7 ratio (281x281)
+PASS 1440px team 7 fit/position/zoom
+PASS 1440px no document horizontal overflow
+PASS 768px team 0 ratio (224x224)
+PASS 768px team 0 fit/position/zoom
+PASS 768px team 1 ratio (224x399)
+PASS 768px team 1 fit/position/zoom
+PASS 768px team 2 ratio (224x126)
+PASS 768px team 2 fit/position/zoom
+PASS 768px team 3 ratio (224x314)
+PASS 768px team 3 fit/position/zoom
+PASS 768px team 4 ratio (224x179)
+PASS 768px team 4 fit/position/zoom
+PASS 768px team 5 ratio (224x168)
+PASS 768px team 5 fit/position/zoom
+PASS 768px team 6 ratio (224x224)
+PASS 768px invalid fallback
+PASS 768px team 7 ratio (224x224)
+PASS 768px team 7 fit/position/zoom
+PASS 768px no document horizontal overflow
+PASS 390px team 0 ratio (170x170)
+PASS 390px team 0 fit/position/zoom
+PASS 390px team 1 ratio (170x303)
+PASS 390px team 1 fit/position/zoom
+PASS 390px team 2 ratio (170x96)
+PASS 390px team 2 fit/position/zoom
+PASS 390px team 3 ratio (170x238)
+PASS 390px team 3 fit/position/zoom
+PASS 390px team 4 ratio (170x136)
+PASS 390px team 4 fit/position/zoom
+PASS 390px team 5 ratio (170x128)
+PASS 390px team 5 fit/position/zoom
+PASS 390px team 6 ratio (170x170)
+PASS 390px invalid fallback
+PASS 390px team 7 ratio (170x170)
+PASS 390px team 7 fit/position/zoom
+PASS 390px no document horizontal overflow
+PASS 320px team 0 ratio (286x286)
+PASS 320px team 0 fit/position/zoom
+PASS 320px team 1 ratio (286x508)
+PASS 320px team 1 fit/position/zoom
+PASS 320px team 2 ratio (286x161)
+PASS 320px team 2 fit/position/zoom
+PASS 320px team 3 ratio (286x400)
+PASS 320px team 3 fit/position/zoom
+PASS 320px team 4 ratio (286x229)
+PASS 320px team 4 fit/position/zoom
+PASS 320px team 5 ratio (286x215)
+PASS 320px team 5 fit/position/zoom
+PASS 320px team 6 ratio (286x286)
+PASS 320px invalid fallback
+PASS 320px team 7 ratio (286x286)
+PASS 320px team 7 fit/position/zoom
+PASS 320px no document horizontal overflow
+PASS team search unchanged
+PASS team no JS errors
+PASS [data-gallery-grid] .media-visual ratio and crop {'w': 1198, 'h': 2130, 'iw': 1198, 'ih': 2130, 'fit': 'cover', 'pos': '80% 20%', 'scale': '1.7', 'clip': 'inset(8.23529% 8.23529% 32.9412% 32.9412%)', 'nw': 1600, 'nh': 1200}
+PASS [data-gallery-grid] .media-visual original lightbox URL
+PASS [data-gallery-feature] .media-visual ratio and crop {'w': 526, 'h': 936, 'iw': 526, 'ih': 936, 'fit': 'cover', 'pos': '80% 20%', 'scale': '1.7', 'clip': 'inset(8.23529% 8.23529% 32.9412% 32.9412%)', 'nw': 1600, 'nh': 1200}
+PASS [data-gallery-feature] .media-visual original lightbox URL
+PASS vitrine thumbnail configured {'w': 112, 'h': 199, 'iw': 112, 'ih': 199, 'fit': 'cover', 'pos': '80% 20%', 'scale': '1.7', 'clip': 'inset(8.23529% 8.23529% 32.9412% 32.9412%)', 'nw': 1600, 'nh': 1200}
+PASS editor-content figure actual ratio and zoom {'w': 528, 'h': 352, 'iw': 528, 'ih': 352, 'fit': 'cover', 'pos': '50% 30%', 'scale': '2', 'clip': 'inset(15% 25% 35%)', 'nw': 1600, 'nh': 1200}
+PASS optional image block ratio and zoom {'w': 1164, 'h': 776, 'iw': 1164, 'ih': 776, 'fit': 'cover', 'pos': '50% 50%', 'scale': '1.5', 'clip': 'inset(16.6667%)', 'nw': 1600, 'nh': 1200}
+PASS helper loaded before runtime exposicao/index.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-01.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-02.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-03.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-04.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-05.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-06.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-07.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-08.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-09.html
+PASS helper loaded before runtime exposicao/nucleos/nucleo-10.html
+PASS helper loaded before runtime index.html
+PASS helper loaded before runtime pages/equipe.html
+PASS helper loaded before runtime pages/feira.html
+PASS helper loaded before runtime pages/galeria.html
+PASS helper loaded before runtime pages/informacoes.html
+PASS helper loaded before runtime pages/referencias.html
+PASS helper loaded before runtime pages/videos.html
+PASS helper loaded before runtime pages/vitrine.html
+99 checks passed

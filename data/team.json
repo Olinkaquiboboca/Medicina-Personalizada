@@ -1,0 +1,544 @@
+{
+  "members": [
+    {
+      "name": "Davi Silva",
+      "role": "Apresentador",
+      "order": 0,
+      "published": true,
+      "group": "Apresentação & Exposição do Material",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/davi-silva.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Alécia",
+      "role": "Apresentadora",
+      "order": 0,
+      "published": true,
+      "group": "Apresentação & Exposição do Material",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/alecia.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Anytssa",
+      "role": "Apresentadora",
+      "order": 0,
+      "published": true,
+      "group": "Apresentação & Exposição do Material",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/anytssa.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Camille",
+      "role": "Apresentadora",
+      "order": 0,
+      "published": true,
+      "group": "Apresentação & Exposição do Material",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/camille.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Matheus",
+      "role": "Apresentador",
+      "order": 0,
+      "published": true,
+      "group": "Apresentação & Exposição do Material",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/matheus.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Vitor",
+      "role": "Apresentador",
+      "order": 0,
+      "published": true,
+      "group": "Apresentação & Exposição do Material",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/vitor.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Davi Ribeiro",
+      "role": "Confecção",
+      "order": 0,
+      "published": true,
+      "group": "Confecção do Material para Exposição",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/davi-ribeiro.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Ana Cristina",
+      "role": "Confecção",
+      "order": 0,
+      "published": true,
+      "group": "Confecção do Material para Exposição",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/ana-cristina.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Maria Cecilia",
+      "role": "Confecção",
+      "order": 0,
+      "published": true,
+      "group": "Confecção do Material para Exposição",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/maria-cecilia.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Lucas Matheus",
+      "role": "Confecção",
+      "order": 0,
+      "published": true,
+      "group": "Confecção do Material para Exposição",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/lucas-matheus.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Pedro",
+      "role": "Confecção",
+      "order": 0,
+      "published": true,
+      "group": "Confecção do Material para Exposição",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/pedro.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Ana Beatriz",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/ana-beatriz.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Alícia",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/alicia.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Lyvia",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/lyvia.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "José Marcos",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/jose-marcos.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Julia Roberta",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/julia-roberta.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Maria Julia",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/maria-julia.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 0.5
+      }
+    },
+    {
+      "name": "Wallas",
+      "role": "Decoração",
+      "order": 0,
+      "published": true,
+      "group": "Organização dos Stands Inicio - Final",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/wallas.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Ane Louise",
+      "role": "Produção",
+      "order": 0,
+      "published": true,
+      "group": "Produção de Revista Científica e Vídeo",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/ane-louise.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Bianca",
+      "role": "Produção",
+      "order": 0,
+      "published": true,
+      "group": "Produção de Revista Científica e Vídeo",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/bianca.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Felipe",
+      "role": "Produção",
+      "order": 0,
+      "published": true,
+      "group": "Produção de Revista Científica e Vídeo",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/felipe.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Kaique",
+      "role": "Produção",
+      "order": 0,
+      "published": true,
+      "group": "Produção de Revista Científica e Vídeo",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/kaique.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Lyandra",
+      "role": "Produção",
+      "order": 0,
+      "published": true,
+      "group": "Produção de Revista Científica e Vídeo",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/lyandra.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Vitória",
+      "role": "Produção",
+      "order": 0,
+      "published": true,
+      "group": "Produção de Revista Científica e Vídeo",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/vitoria.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Clara",
+      "role": "Mídia",
+      "order": 0,
+      "published": true,
+      "group": "Divulgação e Publicação do Evento",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/clara.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Gabriela",
+      "role": "Mídia",
+      "order": 0,
+      "published": true,
+      "group": "Divulgação e Publicação do Evento",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/gabriela.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Guilherme",
+      "role": "Mídia",
+      "order": 0,
+      "published": true,
+      "group": "Divulgação e Publicação do Evento",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/guilherme.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Nicolas",
+      "role": "Mídia",
+      "order": 0,
+      "published": true,
+      "group": "Divulgação e Publicação do Evento",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/nicolas.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Sofia",
+      "role": "Mídia",
+      "order": 0,
+      "published": true,
+      "group": "Divulgação e Publicação do Evento",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/sofia.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    },
+    {
+      "name": "Icaro",
+      "role": "Mídia",
+      "order": 0,
+      "published": true,
+      "group": "Divulgação e Publicação do Evento",
+      "bio": "",
+      "contributions": [],
+      "photo": {
+        "src": "assets/images/equipe/icaro.jpeg",
+        "alt": "",
+        "fit": "cover",
+        "position": "50% 50%",
+        "published": true,
+        "aspectRatio": "1:1",
+        "zoom": 1
+      }
+    }
+  ]
+}

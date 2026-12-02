@@ -1,0 +1,18 @@
+{
+  "version": "1.1.0-rc.3",
+  "site": {
+    "title": "Medicina personalizada",
+    "subtitle": "Exposição científica digital",
+    "theme": "Genética e medicina personalizada",
+    "publicUrl": "https://olinkaquiboboca.github.io/Medicina-Personalizada/"
+  },
+  "media": {
+    "mode": "auto",
+    "cloudinary": {
+      "cloudName": "",
+      "imageTransformation": "c_limit",
+      "videoTransformation": "q_auto",
+      "autoFormatQuality": true
+    }
+  }
+}

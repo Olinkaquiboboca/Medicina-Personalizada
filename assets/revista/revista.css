@@ -1,0 +1,149 @@
+:is(#revista-destaque,#revista-leitor) :where(*):not(svg,svg *){all:revert;box-sizing:border-box}
+:is(#revista-destaque,#revista-leitor){color-scheme:light;--paper:#f4f0e4;--ink:#192f2d;--muted:#52665e;--line:#cbd0c3;--green:#13584e;--lime:#dce9a5;--serif:AtlasSerif,Georgia,"Times New Roman",serif;--sans:AtlasSans,Arial,sans-serif}
+:is(#revista-destaque,#revista-leitor) *{box-sizing:border-box}
+:is(#revista-destaque,#revista-leitor){margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans)}
+:is(#revista-destaque,#revista-leitor) a{color:inherit}
+:is(#revista-destaque,#revista-leitor) button,:is(#revista-destaque,#revista-leitor) input{font:inherit}
+:is(#revista-destaque,#revista-leitor) button,:is(#revista-destaque,#revista-leitor) a{-webkit-tap-highlight-color:transparent}
+:is(#revista-destaque,#revista-leitor) button{cursor:pointer}
+:is(#revista-destaque,#revista-leitor) a:focus-visible,:is(#revista-destaque,#revista-leitor) button:focus-visible,:is(#revista-destaque,#revista-leitor) input:focus-visible{outline:3px solid #e79b37;outline-offset:4px}
+:is(#revista-destaque,#revista-leitor) a{text-decoration:none}
+:is(#revista-destaque,#revista-leitor) img{max-width:100%;display:block}
+:is(#revista-destaque,#revista-leitor) svg{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:is(#revista-destaque,#revista-leitor) .wrap{max-width:1240px;margin:auto;padding-inline:36px}
+:is(#revista-destaque,#revista-leitor) .eyebrow{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:9px}
+:is(#revista-destaque,#revista-leitor) .dot{width:8px;height:8px;border-radius:50%;background:#92c4a3;box-shadow:0 0 0 4px #92c4a322;display:inline-block}
+:is(#revista-destaque,#revista-leitor) .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:5px;padding:12px 19px;font-weight:700;font-size:14px;border:1px solid transparent;transition:background .2s,transform .2s;color:#173831;background:var(--lime)}
+:is(#revista-destaque,#revista-leitor) .btn:hover{background:#e9f4bb;transform:translateY(-2px)}
+:is(#revista-destaque,#revista-leitor) .btn.outline{border-color:#ffffff55;color:white;background:transparent}
+:is(#revista-destaque,#revista-leitor) .btn.outline:hover{background:#ffffff12}
+:is(#revista-destaque,#revista-leitor) .btn.dark{background:var(--green);color:white}
+:is(#revista-destaque,#revista-leitor) .btn.light{border-color:var(--line);background:transparent;color:var(--ink)}
+:is(#revista-destaque,#revista-leitor) .btn.light:hover{background:#e6e9db}
+:is(#revista-destaque,#revista-leitor) .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+:is(#revista-destaque,#revista-leitor) .intro{padding-block:36px 22px;display:flex;justify-content:space-between;align-items:end;gap:20px}
+:is(#revista-destaque,#revista-leitor) .intro h2{font:400 clamp(30px,4vw,52px)/1.07 var(--serif);margin:8px 0 0;letter-spacing:-.04em}
+:is(#revista-destaque,#revista-leitor) .intro p{max-width:390px;color:var(--muted);margin:0;font-size:14px}
+:is(#revista-destaque,#revista-leitor) .feature{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:1.04fr .96fr;min-height:500px;background:#143e37;color:#f7f4e8;border-radius:9px;box-shadow:0 18px 45px #1d3a2820}
+:is(#revista-destaque,#revista-leitor) .feature:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 78% 50%,#387d65 0,transparent 55%),linear-gradient(110deg,#112e2b,#17483c);}
+:is(#revista-destaque,#revista-leitor) .feature-copy{padding:48px 0 48px 48px;align-self:center;position:relative;z-index:2;animation:revista-enter .7s both}
+:is(#revista-destaque,#revista-leitor) .feature h2{font:400 clamp(45px,5.8vw,78px)/.99 var(--serif);letter-spacing:-.055em;margin:22px 0 18px}
+:is(#revista-destaque,#revista-leitor) .feature h2 em{color:#dce9a5;font-weight:400}
+:is(#revista-destaque,#revista-leitor) .feature .description{font-size:17px;color:#e2e9d8;max-width:450px;margin:0 0 25px}
+:is(#revista-destaque,#revista-leitor) .feature-meta{display:flex;gap:14px;flex-wrap:wrap;margin-top:23px;font-size:12px;color:#c6d8c9;align-items:center}
+:is(#revista-destaque,#revista-leitor) .feature-meta span+span:before{content:"·";margin-right:14px;color:#91b99b}
+:is(#revista-destaque,#revista-leitor) .feature-art{position:relative;min-height:480px;display:grid;place-items:center;isolation:isolate;overflow:hidden}
+:is(#revista-destaque,#revista-leitor) .orbit{position:absolute;border:1px solid #b6d1ac40;width:82%;aspect-ratio:1;border-radius:50%;z-index:-1}
+:is(#revista-destaque,#revista-leitor) .orbit.o2{width:65%;border-style:dashed;animation:revista-spin 65s linear infinite}
+:is(#revista-destaque,#revista-leitor) .orbit.o3{width:105%;opacity:.5}
+:is(#revista-destaque,#revista-leitor) .orbit.o2:after{content:"";position:absolute;width:9px;height:9px;background:#e2edb5;border-radius:50%;top:14%;left:12%;box-shadow:0 0 15px #dce9a5}
+:is(#revista-destaque,#revista-leitor) .book-stage{position:relative;width:min(64%,310px);aspect-ratio:595.5/842.25;perspective:1200px;transform:translateX(-12px);animation:revista-enter .9s .1s both}
+:is(#revista-destaque,#revista-leitor) .book{display:block;position:absolute;inset:0;transform:rotate(-7deg) rotateY(-11deg);transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1);box-shadow:18px 25px 38px #071a19a0,5px 5px 0 #d9dfce,8px 8px 0 #7c9b84;border-radius:2px}
+:is(#revista-destaque,#revista-leitor) .book img{height:100%;width:100%;object-fit:cover;border-radius:2px}
+:is(#revista-destaque,#revista-leitor) .book:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0003,transparent 4%,#fff1 5%,transparent 10%);pointer-events:none}
+:is(#revista-destaque,#revista-leitor) .book:hover,:is(#revista-destaque,#revista-leitor) .book:focus-visible{transform:rotate(-2deg) rotateY(0) translateY(-9px)}
+:is(#revista-destaque,#revista-leitor) .leaf{position:absolute;width:91%;height:95%;object-fit:cover;left:19%;top:0;transform:rotate(10deg) translate(10%,4%);box-shadow:10px 20px 34px #0b201d77;transition:transform .6s;border:1px solid #d0dfd0}
+:is(#revista-destaque,#revista-leitor) .book-stage:hover .leaf{transform:rotate(14deg) translate(15%,3%)}
+:is(#revista-destaque,#revista-leitor) .art-label{position:absolute;right:24px;bottom:20px;color:#c6dac7;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+:is(#revista-destaque,#revista-leitor) .art-index{position:absolute;top:22px;right:24px;font:italic 24px var(--serif);color:#cee3bf}
+:is(#revista-destaque,#revista-leitor) .quick{border-bottom:1px solid var(--line);padding:20px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+:is(#revista-destaque,#revista-leitor) .quick a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 12px 6px 0;font-size:14px}
+:is(#revista-destaque,#revista-leitor) .quick a+ a{border-left:1px solid var(--line);padding-left:20px}
+:is(#revista-destaque,#revista-leitor) .quick strong{display:block}
+:is(#revista-destaque,#revista-leitor) .quick small{color:var(--muted)}
+:is(#revista-destaque,#revista-leitor) .quick a:hover strong{color:#187563}
+:is(#revista-destaque,#revista-leitor) .footer{padding:32px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px}
+:is(#revista-destaque,#revista-leitor) .reader-head{padding-block:30px 20px;display:flex;align-items:end;justify-content:space-between;gap:24px}
+:is(#revista-destaque,#revista-leitor) .reader-head h1{font:400 clamp(32px,4.5vw,54px)/1.04 var(--serif);letter-spacing:-.045em;margin:10px 0 6px}
+:is(#revista-destaque,#revista-leitor) .reader-head p{margin:0;color:var(--muted);font-size:14px}
+:is(#revista-destaque,#revista-leitor) .reader-layout{border:1px solid #b9c5b7;border-radius:10px;overflow:hidden;background:#e4e9dc;display:grid;grid-template-columns:238px minmax(0,1fr);min-height:620px;box-shadow:0 14px 40px #17372810}
+:is(#revista-destaque,#revista-leitor) .sidebar{background:#f9f7ed;border-right:1px solid #c7d0c1;padding:19px 15px;min-width:0}
+:is(#revista-destaque,#revista-leitor) .side-title{margin:0 0 12px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+:is(#revista-destaque,#revista-leitor) .tabs{display:flex;border-bottom:1px solid var(--line);gap:8px;margin-bottom:10px}
+:is(#revista-destaque,#revista-leitor) .tab{border:0;background:none;color:var(--muted);font-size:13px;padding:8px 5px;border-bottom:2px solid transparent}
+:is(#revista-destaque,#revista-leitor) .tab[aria-selected=true]{border-color:var(--green);color:var(--green);font-weight:bold}
+:is(#revista-destaque,#revista-leitor) .toc{display:grid;gap:3px}
+:is(#revista-destaque,#revista-leitor) .toc button{display:flex;justify-content:space-between;gap:8px;text-align:left;background:transparent;border:1px solid transparent;border-radius:5px;padding:9px;color:var(--ink);font-size:13px}
+:is(#revista-destaque,#revista-leitor) .toc button span{color:var(--muted);font-variant-numeric:tabular-nums}
+:is(#revista-destaque,#revista-leitor) .toc button:hover,:is(#revista-destaque,#revista-leitor) .toc button.active{background:#e3ebd9;border-color:#c7d6bd}
+:is(#revista-destaque,#revista-leitor) .side-note{font-size:11px;color:var(--muted);line-height:1.5;border-top:1px solid var(--line);padding-top:12px;margin-top:18px}
+:is(#revista-destaque,#revista-leitor) .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:520px;overflow:auto}
+:is(#revista-destaque,#revista-leitor) .thumbs[hidden],:is(#revista-destaque,#revista-leitor) .toc[hidden]{display:none}
+:is(#revista-destaque,#revista-leitor) .thumbs button{background:transparent;border:1px solid transparent;padding:5px;color:var(--muted);border-radius:5px;font-size:11px}
+:is(#revista-destaque,#revista-leitor) .thumbs img{width:100%;aspect-ratio:595.5/842.25;object-fit:contain;background:white;box-shadow:0 1px 5px #0002;margin-bottom:4px}
+:is(#revista-destaque,#revista-leitor) .thumbs button.active{border-color:#3b7865;background:#e3ebd9}
+:is(#revista-destaque,#revista-leitor) .reader-main{min-width:0;display:flex;flex-direction:column}
+:is(#revista-destaque,#revista-leitor) .toolbar{min-height:59px;padding:8px 13px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:#f8f8ee;border-bottom:1px solid #c6d0c1}
+:is(#revista-destaque,#revista-leitor) .group{display:flex;gap:5px;align-items:center}
+:is(#revista-destaque,#revista-leitor) .tool{border:1px solid #c6d0c1;border-radius:5px;background:transparent;color:var(--ink);min-width:36px;height:36px;padding:6px;display:inline-flex;justify-content:center;align-items:center;font-size:12px;gap:5px}
+:is(#revista-destaque,#revista-leitor) .tool:hover{background:#e1ebd8}
+:is(#revista-destaque,#revista-leitor) .tool:disabled{opacity:.35;cursor:default}
+:is(#revista-destaque,#revista-leitor) .page-field{width:42px;height:36px;background:white;border:1px solid #c6d0c1;border-radius:5px;text-align:center;color:var(--ink)}
+:is(#revista-destaque,#revista-leitor) .counter,:is(#revista-destaque,#revista-leitor) .zoom-label{font-size:12px;color:var(--muted);white-space:nowrap}
+:is(#revista-destaque,#revista-leitor) .progress{height:3px;background:#cad6c8}
+:is(#revista-destaque,#revista-leitor) .progress span{display:block;height:100%;background:#32816d;transition:width .25s}
+:is(#revista-destaque,#revista-leitor) .viewport{height:610px;overflow:auto;overscroll-behavior:contain;padding:22px;display:block;position:relative;background:radial-gradient(ellipse at top,#f0f2e7,#dce4d7);scrollbar-color:#9faf9e transparent}
+:is(#revista-destaque,#revista-leitor) .sheet{width:min(100%, 390px);margin:0 auto;transition:width .2s}
+:is(#revista-destaque,#revista-leitor) .sheet img{width:100%;height:auto;max-width:none;box-shadow:0 9px 25px #1c392a25;background:white;aspect-ratio:595.5/842.25}
+:is(#revista-destaque,#revista-leitor) .sheet img.turn{animation:revista-turn .28s both}
+:is(#revista-destaque,#revista-leitor) .reader-bottom{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 15px;background:#f8f8ee;border-top:1px solid #c6d0c1;font-size:12px;color:var(--muted)}
+:is(#revista-destaque,#revista-leitor) .reader-bottom button{background:none;border:0;color:var(--green);font-weight:bold;padding:8px}
+:is(#revista-destaque,#revista-leitor) .reader-bottom button:disabled{opacity:.35}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen{border:0;border-radius:0;grid-template-columns:238px minmax(0,1fr)}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .viewport{height:auto;flex:1}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .sheet{width:min(100%, 510px)}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .reader-main{height:100vh}
+:is(#revista-destaque,#revista-leitor) .mobile-toc{display:none}
+:is(#revista-destaque,#revista-leitor) .credits{margin-top:23px;border-top:1px solid var(--line);padding-top:15px;font-size:13px;color:var(--muted)}
+:is(#revista-destaque,#revista-leitor) .credits summary{cursor:pointer;color:var(--ink);font-weight:700}
+:is(#revista-destaque,#revista-leitor) .credits p{max-width:850px}
+:is(#revista-destaque,#revista-leitor) .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@keyframes  revista-enter{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes  revista-spin{to{rotate:360deg}}
+@keyframes  revista-turn{from{opacity:.4;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
+@media (max-width:800px){:is(#revista-destaque,#revista-leitor) .wrap{padding-inline:20px}
+:is(#revista-destaque,#revista-leitor) .feature{grid-template-columns:1fr}
+:is(#revista-destaque,#revista-leitor) .feature-copy{padding:32px 26px 12px}
+:is(#revista-destaque,#revista-leitor) .feature-art{min-height:390px}
+:is(#revista-destaque,#revista-leitor) .book-stage{width:min(53%,245px)}
+:is(#revista-destaque,#revista-leitor) .feature h2{font-size:clamp(43px,9vw,68px)}
+:is(#revista-destaque,#revista-leitor) .intro,:is(#revista-destaque,#revista-leitor) .reader-head{align-items:start;flex-direction:column;gap:12px}
+:is(#revista-destaque,#revista-leitor) .intro{padding-block:25px 16px}
+:is(#revista-destaque,#revista-leitor) .quick{grid-template-columns:1fr;gap:0}
+:is(#revista-destaque,#revista-leitor) .quick a+a{border-left:0;border-top:1px solid var(--line);padding-left:0}
+:is(#revista-destaque,#revista-leitor) .quick a{padding:12px 0}
+:is(#revista-destaque,#revista-leitor) .reader-layout,:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen{grid-template-columns:1fr}
+:is(#revista-destaque,#revista-leitor) .sidebar{display:none;border-right:0;border-bottom:1px solid var(--line)}
+:is(#revista-destaque,#revista-leitor) .sidebar.open{display:block}
+:is(#revista-destaque,#revista-leitor) .mobile-toc{display:inline-flex}
+:is(#revista-destaque,#revista-leitor) .viewport{height:min(65vh,620px);min-height:320px;padding:13px}
+:is(#revista-destaque,#revista-leitor) .reader-layout{min-height:0}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .reader-main{height:100dvh}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .sidebar{max-height:40dvh;overflow:auto}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .reader-main:has(.viewport){min-height:0}
+:is(#revista-destaque,#revista-leitor) .footer{flex-wrap:wrap}
+:is(#revista-destaque,#revista-leitor) .reader-head .actions{width:100%}}
+@media (max-width:400px){:is(#revista-destaque,#revista-leitor) .wrap{padding-inline:12px}
+:is(#revista-destaque,#revista-leitor) .feature-copy{padding:26px 19px 8px}
+:is(#revista-destaque,#revista-leitor) .feature-art{min-height:335px}
+:is(#revista-destaque,#revista-leitor) .feature-meta{gap:7px}
+:is(#revista-destaque,#revista-leitor) .feature-meta span+span:before{margin-right:7px}
+:is(#revista-destaque,#revista-leitor) .toolbar{padding:7px;gap:5px}
+:is(#revista-destaque,#revista-leitor) .tool{min-width:31px;padding:4px}
+:is(#revista-destaque,#revista-leitor) .viewport{padding:8px}
+:is(#revista-destaque,#revista-leitor) .btn{padding:10px 12px}
+:is(#revista-destaque,#revista-leitor) .zoom-label{display:none}}
+@media (prefers-reduced-motion:reduce){:is(#revista-destaque,#revista-leitor) *,:is(#revista-destaque,#revista-leitor) *:before,:is(#revista-destaque,#revista-leitor) *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:is(#revista-destaque,#revista-leitor) .reader-layout.pseudo-full{position:fixed;inset:0;z-index:9999;border-radius:0}
+:is(#revista-destaque,#revista-leitor) .reader-layout.pseudo-full .reader-main{height:100dvh}
+:is(#revista-destaque,#revista-leitor) .reader-layout.pseudo-full .viewport{height:auto;flex:1}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .sheet,:is(#revista-destaque,#revista-leitor) .reader-layout.pseudo-full .sheet{max-width:none}
+:is(#revista-destaque,#revista-leitor) .reader-layout:fullscreen .reader-main,:is(#revista-destaque,#revista-leitor) .reader-layout.pseudo-full .reader-main{min-height:0}
+@media (min-width:801px){:is(#revista-destaque,#revista-leitor) .book-stage{width:min(60%,285px)}
+:is(#revista-destaque,#revista-leitor) .art-label{bottom:13px}}
+#revista-destaque {padding: 12px 0 30px; scroll-margin-top:100px;}
+#revista-leitor {min-height:calc(100vh - 76px); padding-bottom:20px;}
+#revista-destaque .wrap,#revista-leitor .wrap{width:100%;}
+#revista-leitor .back-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-weight:700;color:var(--green);font-size:14px;}
+#revista-leitor .back-link:hover{text-decoration:underline;}
+#revista-leitor [hidden]{display:none;}

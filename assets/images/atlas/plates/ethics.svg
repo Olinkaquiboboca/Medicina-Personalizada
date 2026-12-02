@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="t d">
+<title id="t">Três perguntas éticas</title><desc id="d">Antes de usar um dado genético</desc>
+
+<style>
+  .t { font-family: 'Instrument Sans', sans-serif; }
+  .num { font: 700 20px 'Instrument Sans', sans-serif; fill: #B84A2F; }
+  .h { font: 600 27px 'Instrument Sans', sans-serif; fill: #102A24; }
+  .s { font: 400 18px 'Instrument Sans', sans-serif; fill: #55655E; }
+  .scale { font: 600 16px 'Instrument Sans', sans-serif; fill: #14503F; }
+  .step { fill: #FBF8EF; stroke: #D5D8C9; stroke-width: 1.5; }
+  .line { stroke: #14503F; stroke-width: 2; fill: none; }
+  .accent { stroke: #B84A2F; stroke-width: 3; fill: none; }
+</style>
+
+<rect width="1000" height="460" fill="#F4F0E4"/>
+<path d="M0 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M40 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M80 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M120 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M160 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M200 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M240 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M280 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M320 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M360 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M400 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M440 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M480 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M520 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M560 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M600 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M640 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M680 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M720 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M760 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M800 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M840 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M880 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M920 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M960 0V460" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 0H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 40H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 80H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 120H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 160H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 200H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 240H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 280H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 320H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 360H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 400H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<path d="M0 440H1000" stroke="#D5D8C9" stroke-width=".5" opacity=".5"/>
+<text x="40" y="58" class="s" style="font-size:16px;letter-spacing:.08em">Antes de usar um dado genético</text>
+<text x="40" y="108" class="h" style="font-size:38px">Três perguntas éticas</text>
+<rect x="40.0" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="56.0" y="180" class="num">01</text>
+<path d="M110.0 206h40v28h-40Z" fill="#D8E4CF" stroke="#14503F" stroke-width="2"/><path d="M118.0 216h24M118.0 225h16" class="accent"/>
+<text x="130.0" y="298" text-anchor="middle" class="h" style="font-size:21px">Privacidade</text>
+<text x="130.0" y="324" text-anchor="middle" class="s" style="font-size:15px">quem acessa?</text>
+<path d="M226.0 250h178.0" stroke="#14503F" stroke-width="2"/><path d="M396.0 245l8 5-8 5" fill="#14503F"/>
+<rect x="410.0" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="426.0" y="180" class="num">02</text>
+<path d="M480.0 206h40v28h-40Z" fill="#D8E4CF" stroke="#14503F" stroke-width="2"/><path d="M488.0 216h24M488.0 225h16" class="accent"/>
+<text x="500.0" y="298" text-anchor="middle" class="h" style="font-size:21px">Consentimento</text>
+<text x="500.0" y="324" text-anchor="middle" class="s" style="font-size:15px">compreendeu?</text>
+<path d="M596.0 250h178.0" stroke="#14503F" stroke-width="2"/><path d="M766.0 245l8 5-8 5" fill="#14503F"/>
+<rect x="780.0" y="150" width="180" height="200" rx="14" class="step"/>
+<text x="796.0" y="180" class="num">03</text>
+<path d="M850.0 206h40v28h-40Z" fill="#D8E4CF" stroke="#14503F" stroke-width="2"/><path d="M858.0 216h24M858.0 225h16" class="accent"/>
+<text x="870.0" y="298" text-anchor="middle" class="h" style="font-size:21px">Acesso</text>
+<text x="870.0" y="324" text-anchor="middle" class="s" style="font-size:15px">quem pode usar?</text>
+<path d="M40 416H960" stroke="#14503F" stroke-width="1.5"/>
+<text x="40" y="444" class="s" style="font-size:14px">Prancha didática do projeto · sem escala · leia os rótulos na ordem numerada</text>
+</svg>

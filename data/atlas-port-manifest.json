@@ -1,0 +1,92 @@
+{
+  "1": {
+    "chapter": "A base: genética e variabilidade humana",
+    "status": "Reconstrução anterior",
+    "sections": [
+      "1-1",
+      "1-2",
+      "1-3"
+    ]
+  },
+  "2": {
+    "chapter": "Do DNA ao fenótipo: como mecanismos produzem diferenças",
+    "status": "Reconstrução anterior",
+    "sections": [
+      "2-2",
+      "2-3",
+      "2-8"
+    ]
+  },
+  "3": {
+    "chapter": "Como descobrimos o perfil biológico de uma pessoa?",
+    "status": "R3 + curadoria",
+    "sections": [
+      "3-1",
+      "3-2",
+      "3-5"
+    ]
+  },
+  "4": {
+    "chapter": "Do dado à decisão: quando conhecer faz diferença",
+    "status": "R3 + curadoria",
+    "sections": [
+      "4-3",
+      "4-7",
+      "4-9"
+    ]
+  },
+  "5": {
+    "chapter": "Medicamentos e respostas individuais",
+    "status": "R2 + curadoria",
+    "sections": [
+      "5-1",
+      "5-2",
+      "5-4"
+    ]
+  },
+  "6": {
+    "chapter": "Doenças e aplicações: onde a promessa encontra a prática",
+    "status": "Edição inicial",
+    "sections": [
+      "6-1",
+      "6-2",
+      "6-3"
+    ]
+  },
+  "7": {
+    "chapter": "Além do DNA: o organismo como sistema",
+    "status": "Edição inicial",
+    "sections": [
+      "7-1",
+      "7-2",
+      "7-3"
+    ]
+  },
+  "8": {
+    "chapter": "Computação, IA e a nova medicina",
+    "status": "Edição inicial",
+    "sections": [
+      "8-1",
+      "8-2",
+      "8-4"
+    ]
+  },
+  "9": {
+    "chapter": "Limites, riscos, ética e sociedade",
+    "status": "Edição inicial",
+    "sections": [
+      "9-1",
+      "9-2",
+      "9-3"
+    ]
+  },
+  "10": {
+    "chapter": "O futuro: até onde podemos personalizar a medicina?",
+    "status": "Edição inicial",
+    "sections": [
+      "10-1",
+      "10-2",
+      "10-7"
+    ]
+  }
+}

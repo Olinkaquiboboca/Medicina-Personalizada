@@ -1,0 +1,25 @@
+{
+  "members": [
+    {
+      "name": "Nome do integrante",
+      "role": "Pesquisa e apresentação",
+      "group": "Equipe de pesquisa",
+      "bio": "Descrição breve da participação no projeto.",
+      "contributions": [
+        "Pesquisa bibliográfica",
+        "Produção do material didático"
+      ],
+      "order": 1,
+      "published": true,
+      "photo": {
+        "src": "assets/images/equipe/integrante.jpg",
+        "alt": "Retrato do integrante",
+        "fit": "cover",
+        "aspectRatio": "1:1",
+        "position": "50% 35%",
+        "published": true,
+        "zoom": 1.25
+      }
+    }
+  ]
+}

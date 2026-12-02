@@ -1,0 +1,269 @@
+{
+  "image": {
+    "path": "og-image.jpg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/jpeg",
+    "alt": "Ilustração da dupla hélice de DNA e de suas bases nitrogenadas."
+  },
+  "pages": {
+    "index.html": {
+      "name": "Mostra científica",
+      "title": "Mostra científica",
+      "description": "Explore a genética e a medicina personalizada em dez núcleos ilustrados: do DNA às diferenças humanas, ao diagnóstico e aos tratamentos.",
+      "keywords": [
+        "medicina personalizada",
+        "genética humana",
+        "medicina de precisão",
+        "DNA",
+        "mostra científica"
+      ],
+      "type": "WebPage"
+    },
+    "exposicao/index.html": {
+      "name": "Exposição digital",
+      "title": "Exposição científica digital",
+      "description": "Percorra dez núcleos de genética e medicina personalizada, da organização do corpo humano às aplicações, à ética e ao futuro da medicina.",
+      "keywords": [
+        "exposição científica",
+        "genética",
+        "medicina personalizada",
+        "educação científica"
+      ],
+      "type": "CollectionPage"
+    },
+    "pages/vitrine.html": {
+      "name": "Mostra científica",
+      "title": "Vitrine da mostra científica",
+      "description": "Conheça a mostra de medicina personalizada da Escola Municipal Vereador João Bosco Ribeiro: projeto, equipe, registros e materiais.",
+      "keywords": [
+        "mostra científica",
+        "Paulo Afonso",
+        "medicina personalizada",
+        "João Bosco Ribeiro"
+      ],
+      "type": "CollectionPage"
+    },
+    "pages/feira.html": {
+      "name": "Sobre o projeto",
+      "title": "Sobre o projeto",
+      "description": "Entenda a proposta da mostra científica: como a genética e a diversidade humana ajudam a investigar a prevenção, o diagnóstico e o tratamento.",
+      "keywords": [
+        "projeto científico",
+        "genética",
+        "diversidade humana",
+        "medicina personalizada"
+      ],
+      "type": "AboutPage"
+    },
+    "pages/equipe.html": {
+      "name": "Equipe",
+      "title": "Equipe da mostra científica",
+      "description": "Conheça os participantes responsáveis pela pesquisa, organização e apresentação da mostra científica sobre genética e medicina personalizada.",
+      "keywords": [
+        "equipe",
+        "mostra científica",
+        "pesquisa escolar",
+        "medicina personalizada"
+      ],
+      "type": "WebPage"
+    },
+    "pages/galeria.html": {
+      "name": "Galeria",
+      "title": "Galeria da mostra científica",
+      "description": "Espaço para os registros fotográficos dos bastidores, da preparação e da apresentação da mostra científica de medicina personalizada.",
+      "keywords": [
+        "galeria",
+        "fotografia",
+        "mostra científica",
+        "bastidores"
+      ],
+      "type": "CollectionPage"
+    },
+    "pages/informacoes.html": {
+      "name": "Informações",
+      "title": "Informações da mostra científica",
+      "description": "Consulte data, horário, escola e local da mostra científica de medicina personalizada em Paulo Afonso, Bahia, e planeje sua visita.",
+      "keywords": [
+        "mostra científica",
+        "Paulo Afonso",
+        "Bahia",
+        "visita",
+        "medicina personalizada"
+      ],
+      "type": "WebPage"
+    },
+    "pages/referencias.html": {
+      "name": "Referências e créditos",
+      "title": "Referências e créditos científicos",
+      "description": "Consulte as referências científicas, os livros, as fontes do Atlas e os créditos e licenças das figuras da exposição de medicina personalizada.",
+      "keywords": [
+        "referências científicas",
+        "genética",
+        "fontes",
+        "licenças",
+        "atlas"
+      ],
+      "type": "CollectionPage"
+    },
+    "pages/videos.html": {
+      "name": "Vídeos",
+      "title": "Vídeos da mostra científica",
+      "description": "Espaço dedicado aos materiais audiovisuais da equipe e da apresentação da mostra científica sobre genética e medicina personalizada.",
+      "keywords": [
+        "vídeos",
+        "mostra científica",
+        "genética",
+        "educação científica"
+      ],
+      "type": "CollectionPage"
+    },
+    "exposicao/nucleos/nucleo-01.html": {
+      "name": "Genética e variabilidade humana",
+      "title": "Genética e variabilidade humana",
+      "description": "Entenda a organização do corpo, as células, o DNA, a cromatina e o genoma para compreender as diferenças biológicas entre as pessoas.",
+      "keywords": [
+        "genética humana",
+        "DNA",
+        "genoma",
+        "cromatina",
+        "variabilidade genética"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-02.html": {
+      "name": "Do DNA à doença",
+      "title": "Do DNA à doença",
+      "description": "Descubra como DNA, RNA, proteínas e variantes genéticas se relacionam com a hemoglobina, as doenças hereditárias e o câncer.",
+      "keywords": [
+        "expressão gênica",
+        "RNA",
+        "proteínas",
+        "variantes genéticas",
+        "hemoglobina"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-03.html": {
+      "name": "Descobrindo o perfil biológico",
+      "title": "Descobrindo o perfil biológico",
+      "description": "Conheça a coleta de amostras, o sequenciamento de DNA e a interpretação de variantes, do exame genético à decisão clínica.",
+      "keywords": [
+        "sequenciamento de DNA",
+        "amostras biológicas",
+        "variantes genéticas",
+        "testes genéticos"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-04.html": {
+      "name": "Do dado à decisão médica",
+      "title": "Do dado à decisão médica",
+      "description": "Entenda como biomarcadores, probabilidades e evidências ajudam a interpretar exames e orientar decisões médicas em contexto clínico.",
+      "keywords": [
+        "biomarcadores",
+        "risco clínico",
+        "evidência científica",
+        "decisão médica"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-05.html": {
+      "name": "Medicamentos e respostas individuais",
+      "title": "Medicamentos e respostas individuais",
+      "description": "Explore como a farmacogenética, as enzimas e o metabolismo influenciam as respostas aos medicamentos e os limites dos testes genéticos.",
+      "keywords": [
+        "farmacogenética",
+        "farmacogenômica",
+        "metabolismo",
+        "medicamentos",
+        "clopidogrel"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-06.html": {
+      "name": "Doenças e aplicações reais",
+      "title": "Doenças e aplicações reais",
+      "description": "Conheça aplicações da medicina personalizada em câncer, doenças raras, prevenção cardiovascular e terapias gênicas, com seus limites.",
+      "keywords": [
+        "oncologia",
+        "doenças raras",
+        "risco cardiovascular",
+        "terapia gênica"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-07.html": {
+      "name": "Além do DNA",
+      "title": "Além do DNA",
+      "description": "Explore epigenética, expressão gênica, proteínas, metabólitos, microbioma e ambiente para entender outras camadas da biologia humana.",
+      "keywords": [
+        "epigenética",
+        "transcriptômica",
+        "proteômica",
+        "metabolômica",
+        "microbioma"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-08.html": {
+      "name": "Computação, IA e a nova medicina",
+      "title": "Computação, IA e a nova medicina",
+      "description": "Entenda como a bioinformática e a inteligência artificial ajudam a interpretar dados biológicos, e por que validação e supervisão são essenciais.",
+      "keywords": [
+        "bioinformática",
+        "inteligência artificial",
+        "dados biológicos",
+        "viés",
+        "validação"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-09.html": {
+      "name": "Limites, riscos, ética e sociedade",
+      "title": "Limites, riscos, ética e sociedade",
+      "description": "Reflita sobre privacidade genética, consentimento, resultados inesperados, discriminação e desigualdades no acesso à medicina personalizada.",
+      "keywords": [
+        "bioética",
+        "privacidade genética",
+        "consentimento",
+        "discriminação genética"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "exposicao/nucleos/nucleo-10.html": {
+      "name": "O futuro da medicina",
+      "title": "O futuro da medicina",
+      "description": "Explore organoides, biópsia líquida, terapias individualizadas e gêmeos digitais, distinguindo prática clínica, pesquisa e expectativas.",
+      "keywords": [
+        "organoides",
+        "biópsia líquida",
+        "terapia individualizada",
+        "gêmeo digital"
+      ],
+      "type": "WebPage",
+      "educational": true
+    },
+    "revista/index.html": {
+      "name": "Revista Científica Estud+",
+      "title": "Revista Científica Estud+ · 2026",
+      "description": "Leia ou baixe gratuitamente a primeira edição da Revista Científica Estud+ sobre medicina personalizada, produzida para a Mostra Científica 2026.",
+      "keywords": [
+        "revista científica Estud+",
+        "medicina personalizada",
+        "mostra científica",
+        "PDF"
+      ],
+      "type": "WebPage"
+    }
+  }
+}

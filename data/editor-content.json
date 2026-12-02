@@ -1,0 +1,1073 @@
+{
+  "version": 1,
+  "texts": {
+    "index.html:001": "Como a genética ajuda a compreender as diferenças entre pessoas e suas respostas aos tratamentos.",
+    "exposicao.html:000": "",
+    "exposicao.html:001": "Exposição digital",
+    "exposicao.html:002": "Dez núcleos: da organização do corpo às aplicações e aos limites da medicina personalizada.",
+    "exposicao.html:003": "Diferenças entre pessoas",
+    "exposicao.html:004": "Genes, desenvolvimento e ambiente.",
+    "exposicao.html:005": "Do corpo à célula",
+    "exposicao.html:006": "Organismo, tecidos e células.",
+    "exposicao.html:007": "Dentro do núcleo",
+    "exposicao.html:008": "DNA, histonas e cromatina.",
+    "exposicao.html:009": "A informação genética",
+    "exposicao.html:010": "Genes, cromossomos e genoma.",
+    "exposicao.html:011": "Núcleos 02 a 10 — leituras e atividades interativas.",
+    "vitrine.html:000": "",
+    "vitrine.html:003": "",
+    "vitrine.html:004": "O projeto",
+    "vitrine.html:005": "Como as diferenças biológicas podem influenciar a prevenção, o diagnóstico e o tratamento de doenças.",
+    "vitrine.html:006": "Informações e materiais",
+    "feira.html:000": "Sobre o projeto",
+    "feira.html:002": "O trabalho investiga como a genética ajuda a compreender a diversidade biológica humana e como essas informações podem contribuir para a prevenção, o diagnóstico e o tratamento de doenças.",
+    "feira.html:003": "Por que medicina personalizada?",
+    "feira.html:004": "Pessoas podem apresentar respostas diferentes a uma mesma condição ou intervenção               médica. A genética ajuda a investigar parte dessas diferenças, mas precisa ser               interpretada junto de informações clínicas, moleculares e ambientais.",
+    "feira.html:005": "Objetivo",
+    "feira.html:006": "O percurso começa na organização do material genético, avança pelos mecanismos que               conectam DNA e funcionamento biológico e chega às aplicações, possibilidades e limites               da medicina personalizada.",
+    "feira.html:007": "Conteúdo da apresentação",
+    "feira.html:008": "",
+    "feira.html:009": "Bases da genética",
+    "feira.html:010": "Conhecer DNA, genes, cromossomos, proteínas e variabilidade biológica.",
+    "feira.html:011": "Métodos de investigação",
+    "feira.html:012": "Entender como a ciência mede, compara e interpreta informações biológicas.",
+    "feira.html:013": "Aplicações e limites",
+    "feira.html:014": "Examinar como evidências podem orientar decisões médicas e quais são seus limites.",
+    "feira.html:015": "A apresentação presencial reúne os temas do percurso. No site, as figuras, as explicações e as referências ficam disponíveis para consulta.",
+    "nucleo-01.html:000": "Ative o modo apresentação para ampliar o espaço do conteúdo. Use os botões ou as setas             do teclado quando o foco estiver no texto. Esc fecha a figura ou sai da apresentação.",
+    "nucleo-01.html:001": "Duas pessoas, uma mesma espécie — e muitas diferenças",
+    "nucleo-01.html:002": "A organização humana é amplamente compartilhada. Ainda assim, cada organismo reúne                 uma combinação particular de características e experiências biológicas.",
+    "nucleo-01.html:003": "Se todos os seres humanos possuem essencialmente o mesmo conjunto de genes, por que                 somos biologicamente diferentes?",
+    "nucleo-01.html:004": "O corpo humano segue uma organização geral compartilhada: células formam tecidos,               tecidos participam da construção dos órgãos e os órgãos atuam em sistemas integrados.               Mas indivíduos não são cópias uns dos outros. Há diferenças na sequência do DNA, na               regulação e na expressão dos genes, no desenvolvimento e nas condições ambientais ao               longo da vida.",
+    "nucleo-01.html:005": "A genética oferece uma parte importante dessa explicação. Para compreender seu alcance               — e também seus limites — precisamos observar como a informação genética está               organizada dentro das células.",
+    "nucleo-01.html:006": "Diferença genética não é sinônimo de doença. Uma variante pode não ter efeito                 clínico conhecido, pode modificar uma característica ou, em contextos específicos,                 contribuir para uma condição. A interpretação depende de evidências.",
+    "nucleo-01.html:007": "Do organismo às células",
+    "nucleo-01.html:008": "Para compreender processos do organismo, descemos por escalas de organização — sem                 esquecer que elas se conectam entre si.",
+    "nucleo-01.html:009": "O corpo integra sistemas, órgãos e tecidos.",
+    "nucleo-01.html:010": "Os tecidos incluem células e matriz extracelular.",
+    "nucleo-01.html:011": "Uma unidade estrutural e funcional da vida.",
+    "nucleo-01.html:012": "Figuras de referência diferentes, não um aumento contínuo da mesma amostra. Abra cada imagem para consultar os detalhes originais.",
+    "nucleo-01.html:013": "Um organismo não funciona como uma estrutura única e indivisível. Sistemas integram               órgãos; órgãos são constituídos por diferentes tecidos; tecidos reúnem células e               matriz extracelular. As células realizam processos que sustentam as funções dos               tecidos e dos órgãos.",
+    "nucleo-01.html:014": "Essa sequência ajuda a localizar as escalas que estamos observando. Ela não é uma               cadeia rígida: vasos percorrem tecidos e órgãos, células trocam sinais e diferentes               sistemas dependem uns dos outros.",
+    "nucleo-01.html:015": "Um tecido reúne células organizadas em uma função",
+    "nucleo-01.html:016": "Os tecidos humanos apresentam diferentes combinações de células e material                   extracelular. A figura reúne exemplos dos quatro tipos básicos de tecido:                   epitelial, conjuntivo, muscular e nervoso.",
+    "nucleo-01.html:017": "Em micrografias, coloração, orientação do corte e preparação influenciam a                   aparência. A imagem é uma amostra didática, não uma visão de todo o órgão.",
+    "nucleo-01.html:018": "Figura 2 · Os quatro tipos primários de tecido",
+    "nucleo-01.html:019": "A célula é uma unidade de organização e funcionamento",
+    "nucleo-01.html:020": "As células humanas apresentam membrana plasmática, citoplasma e estruturas                   internas especializadas. Em muitas delas, o núcleo abriga a maior parte do DNA. A                   figura mostra uma célula humana esquemática com diversos compartimentos.",
+    "nucleo-01.html:021": "É uma representação composta: nenhuma célula específica possui necessariamente                   todas as estruturas nas mesmas proporções ou quantidades. Rótulos principais:                   nucleus = núcleo; chromatin = cromatina; mitochondria = mitocôndrias; plasma                   membrane = membrana plasmática; ribosomes = ribossomos.",
+    "nucleo-01.html:022": "Figura 3 · Visão geral de uma célula humana",
+    "nucleo-01.html:023": "É no contexto celular que encontramos o núcleo, os cromossomos e os mecanismos que                 utilizam e regulam a informação genética. A próxima aproximação nos leva ao material                 genético.",
+    "nucleo-01.html:024": "Dentro do núcleo: DNA, histonas e cromatina",
+    "nucleo-01.html:025": "O DNA é muito longo em relação ao tamanho do núcleo. Sua associação com proteínas                 permite organização e compactação, mas também participa do controle de acesso à                 informação.",
+    "nucleo-01.html:026": "Em células eucarióticas nucleadas, a maior parte do DNA está no núcleo. Ele não fica               simplesmente solto: associa-se a proteínas, entre elas as histonas. Essa associação               forma a cromatina.",
+    "nucleo-01.html:027": "Uma unidade importante dessa organização é o nucleossomo: um trecho de DNA enrolado em               um conjunto de proteínas histonas. Nucleossomos e outras proteínas contribuem para               organizar o material genético e influenciam a acessibilidade de diferentes regiões do               DNA.",
+    "nucleo-01.html:028": "O grau de compactação varia conforme o tipo de célula, a região cromossômica e o               momento. A cromatina não é um pacote estático: sua organização pode mudar e participar               da regulação gênica.",
+    "nucleo-01.html:029": "Compactação em diferentes níveis",
+    "nucleo-01.html:030": "O DNA se associa às histonas formando nucleossomos; esses complexos participam de                   níveis adicionais de organização da cromatina. Durante a divisão celular, os                   cromossomos podem atingir estados altamente condensados e tornar-se mais                   facilmente observáveis.",
+    "nucleo-01.html:031": "O esquema apresenta uma sequência idealizada. A cromatina viva é dinâmica e não se                   organiza uniformemente em uma fibra única e regular. Rótulos: DNA double helix =                   dupla hélice de DNA; DNA wrapped around histone = DNA enrolado em histonas;                   nucleosomes = nucleossomos; duplicated chromosome = cromossomo duplicado.",
+    "nucleo-01.html:032": "Figura 5 · Organização dos cromossomos eucarióticos",
+    "nucleo-01.html:033": "O desenho em X costuma representar um cromossomo duplicado e condensado, com duas                 cromátides-irmãs unidas. Os cromossomos não permanecem com esse formato durante todo                 o ciclo celular.",
+    "nucleo-01.html:034": "O que chamamos de genoma?",
+    "nucleo-01.html:035": "Dois cromossomos, um gene e o genoma completo não são a mesma coisa. Precisamos                 distinguir as escalas para compreender as comparações genéticas.",
+    "nucleo-01.html:036": "Genoma é o conjunto completo do material genético de um organismo ou célula. No ser               humano, a maior parte do DNA está organizada em cromossomos no núcleo. Também existe               uma pequena molécula de DNA nas mitocôndrias.",
+    "nucleo-01.html:037": "Na maioria das células somáticas humanas diploides, o conjunto nuclear é organizado em               23 pares de cromossomos. Um cariótipo organiza cromossomos para observar seu número e               características como tamanho, posição do centrômero e padrão de bandas.",
+    "nucleo-01.html:038": "Um cariótipo responde a perguntas na escala cromossômica. Ele não permite observar               diretamente cada substituição de base do DNA. Outras técnicas são necessárias para               investigar diferenças menores na sequência.",
+    "nucleo-01.html:039": "Uma região funcional do DNA. Muitos genes participam da produção de proteínas;                   outros originam RNAs funcionais.",
+    "nucleo-01.html:040": "Genoma",
+    "nucleo-01.html:041": "O conjunto completo do DNA. Inclui genes e regiões não codificantes, além do DNA                   mitocondrial no caso humano.",
+    "nucleo-01.html:042": "Se compartilhamos uma organização genética amplamente semelhante, de onde vêm as                 diferenças entre indivíduos?",
+    "nucleo-01.html:043": "Agora temos uma base para continuar: pessoas podem apresentar diferentes variantes em               seus genomas, além de diferenças na regulação e na expressão gênica. Parte dessas               variantes é herdada; outras podem surgir ao longo da vida. O significado de cada               diferença precisa ser investigado — ela não é automaticamente uma doença.",
+    "nucleo-01.html:044": "A próxima etapa examina a estrutura do DNA, a expressão dos genes e como determinadas variantes podem alterar proteínas.",
+    "nucleo-01.html:045": "Continue no núcleo 02",
+    "nucleo-01.html:046": "O núcleo 02 desenvolve a relação entre DNA, RNA, proteínas e doença. Os núcleos seguintes abordam exames, tratamentos, aplicações e limites da medicina personalizada.",
+    "nucleo-01.html:047": "Os dez núcleos estão disponíveis no mapa. A apresentação em televisão permanece dedicada ao primeiro núcleo.",
+    "referencias.html:000": "Referências e créditos",
+    "referencias.html:001": "Livros, fontes de consulta e licenças das figuras utilizadas na exposição.",
+    "referencias.html:002": "O projeto prioriza figuras científicas de fontes educacionais reconhecidas, com licença           identificada. Imagens sem permissão de redistribuição não são copiadas para o site: quando           forem úteis, serão apresentadas por meio de link para a página original.",
+    "referencias.html:003": "Fontes científicas de conteúdo",
+    "referencias.html:004": "OpenStax · Biology 2e",
+    "referencias.html:005": "Livro aberto utilizado como fonte para estrutura de nucleotídeos, pareamento de bases,             cromossomos, cromatina e nucleossomos.",
+    "referencias.html:006": "OpenStax · Anatomy & Physiology 2e",
+    "referencias.html:007": "Fonte das figuras de anatomia geral, tipos de tecido e célula humana utilizadas para             apresentar as escalas de organização biológica.",
+    "referencias.html:008": "A edição como um todo informa licença CC BY-SA 4.0; a página oficial especifica que as             imagens provenientes de Anatomy & Physiology da OpenStax são CC BY 4.0,             salvo exceções indicadas em cada figura. Os três arquivos incluídos foram atribuídos             individualmente no manifesto.",
+    "referencias.html:009": "National Human Genome Research Institute (NHGRI)",
+    "referencias.html:010": "Fonte complementar para terminologia e conceitos de genômica e variação humana.",
+    "referencias.html:011": "A galeria de imagens do NHGRI informa que suas imagens são, salvo indicação contrária,             de domínio público e solicita crédito ao instituto. Verifique a indicação específica em             cada item antes de utilizar.",
+    "referencias.html:012": "Créditos das figuras incluídas no site",
+    "referencias.html:013": "Os arquivos das figuras foram renomeados para facilitar sua identificação; consulte os créditos individuais abaixo.",
+    "referencias.html:014": "Imagens de Anatomy & Physiology 2e",
+    "referencias.html:015": "Imagens de Biology 2e",
+    "referencias.html:016": "Não presumimos que uma imagem encontrada em site público pode ser redistribuída. Para             cada figura externa, registramos a fonte e a licença. Se a licença não permitir             incorporar a imagem ao site, o site deverá usar um link para a fonte ou uma alternativa             licenciada.",
+    "referencias.html:017": "O que as licenças exigem",
+    "referencias.html:018": "As figuras de Biology 2e estão sob CC BY-NC-SA 4.0. A edição da Oregon State             University de Anatomy & Physiology 2e possui licença geral CC BY-SA 4.0,             mas sua página oficial informa que as imagens provenientes da obra original OpenStax são             CC BY 4.0, salvo indicação específica em contrário. As três imagens anatômicas incluídas             seguem essa atribuição específica; as figuras de Biology 2e permanecem CC             BY-NC-SA 4.0. Consulte o manifesto por arquivo. CC BY-NC-SA restringe uso comercial e             exige compartilhamento pela mesma licença; CC BY exige atribuição e indicação de             alterações.",
+    "galeria.html:000": "Galeria",
+    "galeria.html:001": "Fotografias dos bastidores, da preparação e da apresentação da mostra.",
+    "galeria.html:002": "Nenhuma foto publicada.",
+    "galeria.html:003": "Os registros da preparação e da feira aparecerão aqui quando forem publicados.",
+    "galeria.html:004": "Ative o JavaScript para carregar a galeria.",
+    "videos.html:000": "Vídeos",
+    "videos.html:001": "Acervo audiovisual da equipe e da apresentação.",
+    "videos.html:002": "",
+    "videos.html:003": "Nenhum vídeo publicado.",
+    "videos.html:004": "",
+    "videos.html:005": "Ative o JavaScript para carregar os vídeos.",
+    "equipe.html:000": "Equipe",
+    "equipe.html:001": "Pessoas responsáveis pela pesquisa e pela apresentação da mostra.",
+    "equipe.html:002": "Nenhum integrante publicado.",
+    "equipe.html:003": "",
+    "informacoes.html:000": "Informações",
+    "informacoes.html:001": "Data, horário e local da apresentação.",
+    "informacoes.html:003": "Escola: A confirmar",
+    "informacoes.html:004": "Turma: A confirmar",
+    "informacoes.html:005": "Data: A confirmar",
+    "informacoes.html:006": "Horário: A confirmar",
+    "informacoes.html:007": "Local",
+    "informacoes.html:008": "Espaço / sala: A confirmar",
+    "informacoes.html:009": "Endereço: A confirmar",
+    "informacoes.html:010": "O endereço completo ainda não foi informado.",
+    "index.html:hero-title": "Por que cada pessoa pode receber um ",
+    "index.html:hero-emphasis": "tratamento diferente?",
+    "nucleo-02.html:title": "Do DNA à doença",
+    "nucleo-02.html:intro": "Uma sequência de DNA é como uma frase escrita com quatro letras.",
+    "nucleo-03.html:title": "Descobrindo o perfil biológico",
+    "nucleo-03.html:intro": "Sequenciar DNA não é olhar um relatório pronto.",
+    "nucleo-04.html:title": "Do dado à decisão médica",
+    "nucleo-04.html:intro": "Um exame devolve um valor.",
+    "nucleo-05.html:title": "Medicamentos e respostas individuais",
+    "nucleo-05.html:intro": "Uma pessoa toma um remédio, em uma situação clínica definida, para reduzir a chance de um novo problema causado por obstrução de vaso.",
+    "nucleo-06.html:title": "Doenças e aplicações reais",
+    "nucleo-06.html:intro": "Até aqui, a mostra falou de mecanismos.",
+    "nucleo-07.html:title": "Além do DNA",
+    "nucleo-07.html:intro": "Células do corpo humano carregam praticamente o mesmo genoma.",
+    "nucleo-08.html:title": "Computação, IA e a nova medicina",
+    "nucleo-08.html:intro": "Um banco de dados pode ter milhões de registros e ainda assim responder mal a uma pergunta.",
+    "nucleo-09.html:title": "Limites, riscos, ética e sociedade",
+    "nucleo-09.html:intro": "Um resultado genético é pessoal, mas não exclusivamente individual.",
+    "nucleo-10.html:title": "O futuro da medicina",
+    "nucleo-10.html:intro": "Quando se fala em futuro da medicina, é comum misturar três situações.",
+    "exposicao.html:m6:2:title": "Do DNA à doença",
+    "exposicao.html:m6:2:short": "Expressão gênica, proteínas e variantes.",
+    "exposicao.html:m6:3:title": "Descobrindo o perfil biológico",
+    "exposicao.html:m6:3:short": "Amostras, sequenciamento e interpretação.",
+    "exposicao.html:m6:4:title": "Do dado à decisão médica",
+    "exposicao.html:m6:4:short": "Biomarcadores, probabilidade e utilidade clínica.",
+    "exposicao.html:m6:5:title": "Medicamentos e respostas individuais",
+    "exposicao.html:m6:5:short": "Farmacogenética e funcionamento dos fármacos.",
+    "exposicao.html:m6:6:title": "Doenças e aplicações reais",
+    "exposicao.html:m6:6:short": "Oncologia, hemoglobinopatias e terapias direcionadas.",
+    "exposicao.html:m6:7:title": "Além do DNA",
+    "exposicao.html:m6:7:short": "Epigenética, moléculas e ambiente.",
+    "exposicao.html:m6:8:title": "Computação, IA e a nova medicina",
+    "exposicao.html:m6:8:short": "Bioinformática, validação e viés.",
+    "exposicao.html:m6:9:title": "Limites, riscos, ética e sociedade",
+    "exposicao.html:m6:9:short": "Privacidade, consentimento e acesso.",
+    "exposicao.html:m6:10:title": "O futuro da medicina",
+    "exposicao.html:m6:10:short": "Prática estabelecida, pesquisa e especulação.",
+    "nucleo-05.html:read:s1:title": "Duas pessoas, o mesmo remédio",
+    "nucleo-05.html:read:s1:p1": "O que aconteceu não começa no remédio. Começa no corpo de cada uma. Idade, outros medicamentos, doenças presentes, alimentação e hábitos mudam o que o organismo faz com uma substância. O DNA entra nessa história como mais uma camada, nem a primeira nem a última.",
+    "nucleo-05.html:read:s1:p2": "O estudo dessa relação tem um nome: farmacogenômica. É a área que investiga como diferenças no DNA influenciam a resposta aos medicamentos. Ela junta a farmacologia, que estuda os remédios, e a genômica, que estuda os conjuntos de genes. A ideia é reduzir a incerteza na escolha do remédio e da dose. Não é a promessa de uma opção perfeita para todos.",
+    "nucleo-05.html:read:s1:p3": "A medicina personalizada usa esse tipo de informação para responder perguntas práticas. Quem tem mais risco de não responder? Quem corre mais risco de efeito indesejado? Existe outra opção mais adequada para aquela situação? São perguntas sobre prevenção, diagnóstico e risco individual. Não são promessas de um remédio perfeito.",
+    "nucleo-05.html:read:s2:title": "Antes de falar em genes, veja o caminho do remédio",
+    "nucleo-05.html:read:s2:p4": "Repare na sequência. O remédio entra no organismo, passa por um órgão, sofre uma transformação molecular, gera um produto ativo e atua numa célula. O efeito clínico aparece no fim dessa cadeia. Entender a cadeia ajuda a entender por que uma diferença biológica pequena pode ter consequência grande.",
+    "nucleo-05.html:read:s3:title": "O que é um gene, afinal",
+    "nucleo-05.html:read:s3:p0": "Um gene é um trecho de DNA. É uma unidade de hereditariedade: passa dos pais para os filhos e guarda instruções usadas pela célula. Muitos genes contêm instruções para fabricar proteínas. Outros produzem moléculas de RNA que ajudam a controlar a atividade da célula. Nem todo gene fabrica proteína.",
+    "nucleo-05.html:read:s3:p1": "Cada pessoa costuma ter duas cópias de cada gene, uma herdada de cada pai. As duas cópias podem ser iguais ou apresentar pequenas diferenças na sequência de bases do DNA. Quando duas pessoas têm formas diferentes do mesmo gene, dizemos que carregam variantes diferentes.",
+    "nucleo-05.html:read:s3:p2": "A palavra variante é mais precisa do que falar em \"gene bom\" ou \"gene ruim\". Uma variação na sequência pode não mudar nada, pode mudar um pouco ou pode mudar bastante a proteína correspondente. O efeito depende de onde a mudança acontece e do que aquela proteína faz.",
+    "nucleo-05.html:read:s3:p3": "No caso da CYP2C19, o gene dá as instruções para montar a enzima que participa da ativação do clopidogrel. Algumas variantes fazem com que a enzima trabalhe menos. O resultado não aparece diretamente no DNA. Aparece na etapa seguinte, quando menos metabólito ativo é formado.",
+    "nucleo-05.html:read:s4:title": "Quando a enzima trabalha menos",
+    "nucleo-05.html:read:s4:p0": "Se a enzima atua menos, o clopidogrel continua sendo ingerido, mas uma parte menor se transforma no produto ativo. A plaqueta recebe menos sinal de inibição. Em situações clínicas específicas, a menor formação do metabólito ativo pode estar associada a maior risco de eventos isquêmicos. Esse risco também depende das demais características da pessoa.",
+    "nucleo-05.html:read:s4:p1": "Essa diferença não é uma ideia abstrata. Foi medida em estudos que compararam a quantidade de metabólito ativo no sangue e a reação das plaquetas em pessoas com diferentes formas de CYP2C19. Também foi observada em estudos com desfechos clínicos em grupos específicos de pacientes.",
+    "nucleo-05.html:read:s4:p2": "Há uma frase que ajuda a fixar a ideia: o gene não transforma o remédio. O gene participa da fabricação da enzima, e a enzima transforma o remédio. Entre a informação herdada e o efeito do medicamento existe uma peça concreta, que é a proteína.",
+    "nucleo-05.html:read:s5:title": "Prevenção, diagnóstico e risco individual",
+    "nucleo-05.html:read:s5:p0": "Aqui está a parte que interessa à medicina personalizada. O resultado de CYP2C19 não diagnostica uma doença. Ele informa sobre uma característica do organismo que pode alterar a resposta a um medicamento usado, em indicações específicas, para reduzir o risco de eventos isquêmicos. Ele não elimina esse risco e não se aplica a todas as pessoas.",
+    "nucleo-05.html:read:s5:p1": "Pense em duas perguntas que aparecem juntas. A primeira: qual é o risco de essa pessoa ter um evento isquêmico? A segunda: qual é o risco de sangramento se ela usar uma opção mais potente? O resultado genético entra na primeira pergunta. Os outros dados da pessoa entram nas duas.",
+    "nucleo-05.html:read:s5:p2": "É por isso que a avaliação individualizada de riscos não pode ser substituída por um único exame. Um resultado de CYP2C19 ganha sentido quando é lido junto com a idade, a doença de base, os remédios em uso, a função do fígado e dos rins e a situação clínica. A prevenção melhora quando essas peças são consideradas em conjunto.",
+    "nucleo-05.html:read:s5:p3": "É importante distinguir duas ideias que parecem próximas. Diagnóstico precoce é identificar uma doença em estágio inicial, antes que apareçam sintomas. A testagem de CYP2C19 não faz isso. Ela é uma avaliação antecipada da resposta terapêutica: uma informação sobre como o organismo tende a lidar com determinado remédio. Confundir as duas leva a pensar que o exame encontra uma doença escondida, o que não é correto. Saber da característica antes de começar o tratamento permite discutir opções com mais tempo.",
+    "nucleo-05.html:read:s6:title": "O que a informação genética não decide",
+    "nucleo-05.html:read:s6:p0": "Nem toda influência genética passa pela enzima que transforma o remédio. Algumas variantes mudam o receptor no qual o medicamento precisa encaixar. Outras alteram transportadores que levam a substância para dentro de um órgão, como acontece com o gene SLCO1B1 e a simvastatina. Há ainda variantes que aumentam a chance de uma reação imunológica a determinado remédio, como ocorre com o HLA-B e o abacavir. Cada caso pede uma informação diferente.",
+    "nucleo-05.html:read:s6:p1": "Outros medicamentos podem inibir a mesma enzima. Algumas drogas reduzem a formação do metabólito ativo mesmo quando a pessoa não carrega as variantes de função reduzida discutidas aqui. O tabagismo, o peso corporal, infecções e alterações da função hepática também mudam a resposta ao longo da vida.",
+    "nucleo-05.html:read:s6:p2": "O organismo também muda. Uma pessoa pode ter uma resposta diferente em dois momentos, porque mudou de medicamento, ganhou peso, passou por uma doença ou envelheceu. Um resultado genético obtido anos atrás continua descrevendo o DNA, mas não descreve sozinho o organismo de agora.",
+    "nucleo-05.html:read:s6:p3": "Por isso, a conclusão mais honesta é simples. A genética amplia a informação disponível para uma decisão clínica. Ela não escolhe o remédio pela pessoa, não elimina o risco de efeito indesejado e não dispensa a conversa com um profissional.",
+    "nucleo-05.html:deep:title": "Para aprofundar",
+    "nucleo-05.html:deep:0:title": "Como os metabolizadores são classificados",
+    "nucleo-05.html:deep:0:p0": "O CPIC classifica a combinação das duas cópias de CYP2C19 em categorias de atividade para este medicamento: ultrarrápida, rápida, normal, intermediária, provável intermediária, lenta e provável lenta. Exemplos usuais: duas cópias *1 correspondem à forma normal; *1 com *17, à rápida; *17 com *17, à ultrarrápida; *1 com *2 ou *1 com *3, à intermediária; *2 com *2, *2 com *3 ou *3 com *3, à lenta. O rótulo \"provável\" aparece quando a evidência sobre determinada variante ainda é limitada.",
+    "nucleo-05.html:deep:0:p1": "Esses rótulos descrevem a atividade da enzima em relação ao clopidogrel. Não são uma nota para a pessoa, nem uma classificação geral de saúde. Outras substâncias podem ser processadas por outras enzimas.",
+    "nucleo-05.html:deep:1:title": "O que dizem as diretrizes e rótulos",
+    "nucleo-05.html:deep:1:p0": "A diretriz do CPIC de 2022 orienta profissionais que já dispõem do resultado genético. Em pessoas com síndrome coronariana aguda ou submetidas a intervenção coronariana percutânea, recomenda evitar o clopidogrel em metabolizadores intermediários e lentos e considerar prasugrel ou ticagrelor quando não houver contraindicação. O rótulo do FDA traz aviso semelhante para metabolizadores lentos. As recomendações mudam conforme a indicação; fora desses cenários, a evidência é mais limitada.",
+    "nucleo-05.html:deep:1:p1": "Alternativas como prasugrel e ticagrelor não dependem da mesma ativação, mas têm risco de sangramento, custo, contraindicações e particularidades próprias. O prasugrel, por exemplo, é contraindicado após acidente vascular cerebral ou ataque isquêmico transitório. O ticagrelor exige duas tomadas diárias e pode causar falta de ar.",
+    "nucleo-05.html:deep:2:title": "A posição da American Heart Association em 2024",
+    "nucleo-05.html:deep:2:p0": "A declaração científica da AHA sobre testagem de CYP2C19 para inibidores orais de P2Y12 conclui que os dados de farmacocinética, farmacodinâmica, ensaios clínicos e metanálises apoiam a testagem antes da prescrição em pacientes com síndrome coronariana aguda ou submetidos a intervenção coronariana percutânea. A declaração também registra condições para implementação: resultado rápido, integração ao prontuário eletrônico, equipe preparada para interpretar o resultado e cobertura por plano de saúde.",
+    "nucleo-05.html:deep:2:p1": "Diretrizes anteriores de cardiologia não recomendavam testagem de rotina. A posição de 2024 é mais favorável em cenários selecionados, não universal. Ela fala em benefício potencial e em necessidade de mais dados de mundo real, não em obrigatoriedade.",
+    "nucleo-05.html:deep:3:title": "Para aprofundar no Atlas integral",
+    "nucleo-05.html:closing:p0": "O clopidogrel mostra como a medicina personalizada trabalha na prática. Ela acompanha o caminho de um remédio pelo organismo, identifica uma etapa que pode variar entre pessoas e transforma essa descoberta em informação sobre risco e prevenção. O DNA entra como uma peça do raciocínio, ao lado da idade, dos outros medicamentos e da doença de base.",
+    "nucleo-05.html:closing:p1": "As aplicações reais levam essa mesma pergunta: quando uma terapia direcionada faz sentido, para quem ela foi estudada e onde a promessa ainda depende de evidência?",
+    "nucleo-05.html:ref:0": "Lee CR et al. Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update. Clin Pharmacol Ther. 2022;112(5):959-967. PMID 35034351.",
+    "nucleo-05.html:ref:1": "FDA. Plavix (clopidogrel bisulfate) tablets: prescribing information, revisado em 09/2022.",
+    "nucleo-05.html:ref:2": "Pereira NL et al. CYP2C19 Genetic Testing for Oral P2Y12 Inhibitor Therapy: A Scientific Statement From the American Heart Association. Circulation, 20/06/2024.",
+    "nucleo-05.html:ref:3": "American Heart Association. CYP2C19 genetic testing for oral P2Y12 inhibitor therapy: top things to know.",
+    "nucleo-05.html:ref:4": "NCBI Bookshelf. Clopidogrel Therapy and CYP2C19 Genotype, Medical Genetics Summaries.",
+    "nucleo-05.html:ref:5": "NHGRI. Pharmacogenomics Fact Sheet, atualizado em 24/12/2024.",
+    "nucleo-05.html:ref:6": "MedlinePlus Genetics. What is a gene?",
+    "nucleo-05.html:ref:7": "MedlinePlus Genetics. What are proteins and what do they do?",
+    "nucleo-05.html:ref:8": "MedlinePlus Genetics. How do genes direct the production of proteins?",
+    "nucleo-05.html:read:s2:m0:title": "No remédio",
+    "nucleo-05.html:read:s2:m0:p0": "O clopidogrel é um exemplo fácil de acompanhar porque ele chega ao corpo numa forma que ainda não age. Para ajudar a reduzir a formação de coágulos, ele precisa ser transformado em outra substância. Chamamos o clopidogrel de pró-fármaco: um remédio que depende de transformação para funcionar.",
+    "nucleo-05.html:read:s2:m1:title": "No fígado",
+    "nucleo-05.html:read:s2:m1:p0": "Essa transformação ocorre principalmente no fígado. O fígado é o órgão que recebe o sangue vindo do intestino, processa parte do que foi absorvido e devolve produtos para a circulação. Lá, proteínas chamadas enzimas aceleram reações químicas. Uma delas, a CYP2C19, participa da conversão do clopidogrel em seu metabólito ativo.",
+    "nucleo-05.html:read:s2:m1:p1": "Metabólito é o produto de uma transformação no organismo. A palavra pode parecer complicada, mas o sentido é simples: o corpo muda a molécula original e cria outra. No caso do clopidogrel, essa nova molécula é a que realmente interfere nas plaquetas.",
+    "nucleo-05.html:read:s2:m2:title": "Na plaqueta",
+    "nucleo-05.html:read:s2:m2:p0": "As plaquetas são fragmentos de células produzidas na medula óssea que circulam no sangue. Quando há uma lesão, elas aderem ao local e umas às outras, ajudando a formar o coágulo que fecha o ferimento. Em certas situações clínicas, esse mesmo mecanismo pode obstruir um vaso já estreito. O metabólito ativo do clopidogrel liga-se a um receptor na superfície da plaqueta e bloqueia parte dessa adesão. A menor formação do metabólito ativo pode reduzir a inibição das plaquetas e, em determinados contextos clínicos, aumentar o risco de eventos cardiovasculares.",
+    "nucleo-05.html:mech:0:title": "Metabolismo",
+    "nucleo-05.html:mech:0:p": "CYP2C19 participa da transformação do clopidogrel em metabólito ativo.",
+    "nucleo-05.html:mech:1:title": "Transporte",
+    "nucleo-05.html:mech:1:p": "SLCO1B1 codifica um transportador hepático; a simvastatina é o exemplo citado.",
+    "nucleo-05.html:mech:2:title": "Resposta imunológica",
+    "nucleo-05.html:mech:2:p": "HLA-B é o exemplo citado para reações imunológicas a determinado remédio.",
+    "nucleo-05.html:closing:title": "O que fica da resposta individual",
+    "nucleo-05.html:bridge:p": "A pergunta continua no núcleo 06.",
+    "nucleo-05.html:read:s1:p0": "Outra pessoa, com o mesmo problema de saúde, toma o mesmo remédio na mesma quantidade. A primeira tem maior probabilidade de proteção. A segunda tem menor probabilidade. Nenhuma das duas errou o horário da dose.",
+    "nucleo-02.html:read:s0:title": "Uma diferença pequena pode não mudar nada",
+    "nucleo-02.html:read:s0:p0": "Mudar uma letra pode não alterar o sentido, pode alterar uma palavra ou pode tornar a frase ilegível. Com os genes acontece algo parecido, mas com uma diferença importante: o resultado depende de onde a mudança ocorre e do que aquela região faz.",
+    "nucleo-02.html:read:s0:p1": "Nem toda variante causa doença. Muitas não mudam a proteína. Outras mudam um aminoácido sem alterar de modo perceptível a função. Algumas interferem na quantidade de proteína produzida ou no momento em que ela é fabricada. Um número menor altera a função de forma relevante em determinadas condições.",
+    "nucleo-02.html:read:s0:p2": "A pergunta que organize esta leitura é simples: o que essa mudança faz na cadeia que vai do DNA à célula?",
+    "nucleo-02.html:read:s1:title": "DNA, RNA e proteína",
+    "nucleo-02.html:read:s1:p0": "Genes são trechos de DNA. Muitos contêm instruções para fabricar proteínas, moléculas que fazem boa parte do trabalho das células. Outros genes produzem RNAs que ajudam a regular a atividade celular.",
+    "nucleo-02.html:read:s1:p1": "Para fabricar uma proteína, a célula copia a informação de um gene para uma molécula de RNA mensageiro. Esse passo chama-se transcrição. Depois, um complexo chamado ribossomo lê o RNA em grupos de três letras, os códons, e monta uma cadeia de aminoácidos. Esse segundo passo chama-se tradução. A cadeia adquire forma e função, e a proteína passa a atuar na célula.",
+    "nucleo-02.html:read:s1:p2": "A sequência de aminoácidos depende da sequência de bases. Se uma variante troca um códon, o aminoácido pode mudar. Se a troca preserva o aminoácido, dizemos que a variante é sinônima. Isso não significa, de forma absoluta, que ela nunca tenha efeito. Ela pode influenciar a quantidade de proteína ou a forma como o RNA é processado. A biologia raramente funciona com uma única consequência previsível.",
+    "nucleo-02.html:read:s2:title": "O exemplo da hemoglobina",
+    "nucleo-02.html:read:s2:p0": "A hemoglobina é uma proteína dos glóbulos vermelhos que transporta oxigênio. O gene HBB contém a instrução para fabricar a beta-globina, uma de suas partes. Uma variante bem estudada troca o aminoácido glutamato por valina na posição 6 da beta-globina.",
+    "nucleo-02.html:read:s2:p1": "A consequência pode ser acompanhada em etapas. Primeiro, a proteína muda: a hemoglobina S (HbS) tem uma propriedade diferente da hemoglobina usual. Depois, as unidades de HbS aderem umas às outras e formam fibras rígidas. Essas fibras deformam o glóbulo vermelho, que adquire formato de foice. Células com essa forma quebram mais cedo, o que reduz o número de glóbulos e causa anemia. Ao mesmo tempo, ficam presas em vasos pequenos e podem provocar dor e dano a órgãos.",
+    "nucleo-02.html:read:s2:p2": "Quando a pessoa tem duas cópias da variante, o quadro é a doença falciforme homozigota. Com uma única cópia, em geral não há doença falciforme, e a variante está associada a alguma resistência à malaria em regiões onde ela é comum. A gravidade também muda quando a variante aparece junto com talassemias ou outras variantes de hemoglobina. Ou seja: uma causa principal não produz um quadro idêntico em todas as pessoas.",
+    "nucleo-02.html:read:s2:p3": "O exemplo mostra duas coisas ao mesmo tempo. Uma mudança em uma posição da sequência pode ter efeito grande, e esse efeito ainda depende do contexto. O gene não age sozinho.",
+    "nucleo-02.html:read:s3:title": "Quando a causa é principal, e quando é uma entre várias",
+    "nucleo-02.html:read:s3:p0": "Algumas doenças têm uma variante principal em um gene e são chamadas de monogênicas. Isso não quer dizer que funcionem como uma equação de uma variável. O exemplo da hemoglobina mostra o porquê: o efeito muda com a combinação das duas cópias do gene e com as outras variantes presentes. A variação em um único gene pode ser necessária para o quadro sem ser suficiente para definir sua intensidade. O diagnóstico precoce, quando possível, ajuda a acompanhar a doença antes que os sinais apareçam.",
+    "nucleo-02.html:read:s3:p1": "A maior parte das condições comuns não funciona assim. Hipertensão, diabetes tipo 2 e muitas formas de câncer envolvem vários genes, cada um com efeito pequeno, além de idade, peso, alimentação, tabagismo e exposições. Nesses casos, uma variante pode aumentar ou diminuir uma probabilidade. Ela não determina o desfecho.",
+    "nucleo-02.html:read:s3:p2": "A avaliação individualizada de risco tenta combinar essas peças. Ela pergunta quanto uma variante muda o risco em determinada população, em determinada idade e diante de outros fatores. Uma probabilidade maior não é uma sentença. Uma probabilidade menor não é proteção garantida.",
+    "nucleo-02.html:read:s4:title": "Câncer é uma história de linhagens",
+    "nucleo-02.html:read:s4:p0": "No câncer, a ideia de uma única causa fica ainda mais frágil. Um tumor é formado por células que acumularam alterações ao longo do tempo. As células descendentes não ficam iguais. Algumas ganham vantagem e se tornam mais frequentes. Outras desaparecem.",
+    "nucleo-02.html:read:s4:p1": "Por isso, um mesmo tumor pode ter áreas diferentes. Um biomarcador encontrado em uma amostra pode estar presente em algumas células e ausente em outras. Essa heterogeneidade ajuda a explicar por que uma terapia pode funcionar por um período e depois perder efeito.",
+    "nucleo-02.html:read:s4:p2": "A prevenção e o diagnóstico precoce também se beneficiam dessa leitura. Entender que o câncer envolve linhagens em evolução ajuda a interpretar exames de rastreamento, biópsias e resultados que mudam com o tempo. Nenhum exame único descreve a história inteira do tumor.",
+    "nucleo-02.html:closing:title": "O que fica desta leitura",
+    "nucleo-02.html:closing:p0": "A etapa seguinte pergunta como essas diferenças são observadas. Antes de falar em tratamento, é preciso entender o que uma amostra contém, como ela é preparada e o que o sequenciamento realmente mede.",
+    "nucleo-02.html:deep:title": "Para aprofundar",
+    "nucleo-02.html:ref:0": "MedlinePlus Genetics. How do genes direct the production of proteins?",
+    "nucleo-02.html:ref:1": "MedlinePlus Genetics. What are proteins and what do they do?",
+    "nucleo-02.html:ref:2": "MedlinePlus Genetics. What is a gene?",
+    "nucleo-02.html:ref:3": "MedlinePlus Genetics. HBB gene.",
+    "nucleo-02.html:ref:4": "NHGRI. Genetic Variation Fact Sheet.",
+    "nucleo-02.html:ref:5": "NCI. Biomarker Testing for Cancer Treatment.",
+    "nucleo-03.html:read:s0:title": "Antes da máquina, existe uma pergunta",
+    "nucleo-03.html:read:s0:p0": "É responder a uma pergunta com um método. A primeira decisão acontece antes de qualquer equipamento: que material será examinado e o que se espera encontrar.",
+    "nucleo-03.html:read:s0:p1": "Uma amostra de sangue, saliva ou tecido não contém apenas DNA. Contém células, proteínas, sais e muitos outros componentes. O laboratório separa o material genético do restante, fragmenta o DNA, seleciona trechos e prepara uma biblioteca que pode ser lida. Cada etapa pode perder material ou introduzir erro. Controles de qualidade mostram se a preparação tem quantidade e diversidade suficientes.",
+    "nucleo-03.html:read:s0:p2": "A escolha da amostra muda a resposta. DNA de leucócitos representa principalmente a linhagem sanguínea. Uma biópsia de tumor pode conter células tumorais e células normais misturadas. Material circulante livre de células pode trazer sinais de vários tecidos. Nenhuma amostra é \"o genoma da pessoa\" em sentido absoluto. Ela é uma janela específica.",
+    "nucleo-03.html:read:s1:title": "O que o sequenciador lê",
+    "nucleo-03.html:read:s1:p0": "O sequenciador não olha um cromossomo inteiro de uma vez. No laboratório, o material recebe um identificador, o DNA é extraído, quantificado e fragmentado. Adaptadores são ligados aos fragmentos, a biblioteca é purificada e amplificada, e controles acompanham cada etapa. Só então o aparelho produz milhões de leituras curtas. Programas alinham essas leituras a uma sequência de referência e procuram posições onde a amostra difere. O resultado é uma lista de posições e de diferenças, não um diagnóstico automático.",
+    "nucleo-03.html:read:s1:p1": "Existem tecnologias com alcances diferentes. O sequenciamento de um trecho, chamado Sanger, lê uma região curta com alta precisão e serve para confirmar uma variante já conhecida. O sequenciamento de nova geração lê milhões de fragmentos ao mesmo tempo. Ele pode ser dirigido a um painel de genes, ao exoma, que reúne as regiões codificantes, ou ao genoma inteiro. Cada escolha responde a uma pergunta diferente. Um exame dirigido a uma variante conhecida não serve para descobrir causas desconhecidas. Um exame amplo encontra mais diferenças e também mais resultados difíceis de interpretar.",
+    "nucleo-03.html:read:s1:p2": "A profundidade da leitura também importa. Se uma região foi lida poucas vezes, uma diferença observada pode ser erro. Se foi lida muitas vezes, a confiança aumenta. Mesmo assim, a interpretação depende da qualidade da preparação, do alinhamento e do contexto clínico.",
+    "nucleo-03.html:read:s2:title": "Classificar uma diferença",
+    "nucleo-03.html:read:s2:p0": "Quando uma variante é encontrada, o passo seguinte é classificá-la. A classificação considera frequência na população, tipo de mudança, efeito previsto na proteína, estudos funcionais e evidências clínicas. A terminologia recomendada usa cinco categorias: patogênica, provavelmente patogênica, de significado incerto, provavelmente benigna e benigna. O termo \"provavelmente\" indica evidência forte, porém incompleta.",
+    "nucleo-03.html:read:s2:p1": "A categoria intermediária, chamada variante de significado incerto, é comum e importante. Ela não é um diagnóstico, não autoriza conduta e não deve ser usada como se fosse uma resposta definitiva. Pode mudar de classificação quando novos dados aparecem. Um laudo com incerteza é uma informação legítima, não uma falha do exame.",
+    "nucleo-03.html:read:s2:p2": "Há uma distinção que vale manter. Diagnóstico precoce é identificar uma doença em estágio inicial, muitas vezes antes dos sintomas. A avaliação antecipada de risco é identificar uma probabilidade ou uma característica que pode influenciar a prevenção. Um exame genético pode fazer a segunda coisa sem fazer a primeira. Confundir as duas gera ansiedade e decisões apressadas.",
+    "nucleo-03.html:read:s3:title": "Do resultado à decisão",
+    "nucleo-03.html:read:s3:p0": "Um laudo útil responde à pergunta que motivou o exame. Em uma criança com sintomas, a busca pode ser por uma causa genética que explique o quadro. Em uma pessoa com histórico familiar, a pergunta pode ser sobre risco de desenvolver uma condição. Em uma gestação, pode ser sobre uma alteração específica. Em um tumor, pode ser sobre uma alteração que orienta terapia.",
+    "nucleo-03.html:read:s3:p1": "A mesma variante pode ter significados diferentes conforme o contexto. Encontrá-la em uma pessoa assintomática não é o mesmo que encontrá-la em alguém com quadro compatível. Encontrá-la em uma amostra tumoral não é o mesmo que encontrá-la no DNA herdado. A interpretação precisa saber de onde veio o material e por que o exame foi feito.",
+    "nucleo-03.html:read:s3:p2": "A prevenção entra quando o resultado permite agir antes do aparecimento de uma doença. Isso pode significar acompanhamento mais próximo, exame de rastreamento em idade adequada ou mudança de fatores modificáveis. Não significa garantia de que a doença não virá. A avaliação individualizada de risco combina o resultado com idade, histórico familiar, exames e condições de saúde.",
+    "nucleo-03.html:read:s4:title": "Limites que precisam aparecer",
+    "nucleo-03.html:read:s4:p0": "Nenhum exame lê tudo. Algumas regiões são difíceis de sequenciar. Algumas variantes escapam ao método escolhido. Ocorrem erros de amostra, de preparo e de interpretação. Um resultado negativo reduz hipóteses, mas não encerra a investigação quando os sinais clínicos continuam presentes.",
+    "nucleo-03.html:read:s4:p1": "Há também o que o exame não deve fazer. Ele não substitui avaliação clínica, não prevê destino e não transforma probabilidade em certeza. Um laudo é uma peça de informação dentro de uma conversa.",
+    "nucleo-03.html:closing:title": "O que fica desta leitura",
+    "nucleo-03.html:closing:p0": "A etapa seguinte pergunta como uma medida se transforma em decisão. Biomarcadores, risco absoluto, evidência de benefício e preferências da pessoa entram na mesma conta. Saber ler um resultado é o primeiro passo. Saber o que ele muda na prática é o segundo.",
+    "nucleo-03.html:deep:title": "Para aprofundar",
+    "nucleo-03.html:ref:0": "MedlinePlus Genetics. How is genetic testing done?",
+    "nucleo-03.html:ref:1": "NHGRI. DNA Sequencing Fact Sheet.",
+    "nucleo-03.html:ref:2": "NHGRI. Genetic Testing, glossário.",
+    "nucleo-03.html:ref:3": "NHGRI. Mosaicism, glossário.",
+    "nucleo-03.html:ref:4": "MedlinePlus Genetics. What is a gene?",
+    "nucleo-03.html:ref:5": "Richards S et al. Standards and guidelines for the interpretation of sequence variants, Genetics in Medicine, 2015.",
+    "nucleo-03.html:ref:6": "NHGRI. Pharmacogenomics Fact Sheet, para a distinção entre resultado e decisão.",
+    "nucleo-04.html:read:s0:title": "O que um número não diz sozinho",
+    "nucleo-04.html:read:s0:p0": "Esse valor pode ser a quantidade de uma proteína no sangue, a presença de uma alteração em um gene ou a contagem de células em um tecido. O número é real. A pergunta clínica vem depois: o que ele muda?",
+    "nucleo-04.html:read:s0:p1": "Uma medida pode servir para três fins diferentes. Pode ajudar a diagnosticar uma condição, estimar o que tende a acontecer ou indicar quem provavelmente se beneficia de uma terapia. São perguntas distintas. Um teste excelente para uma delas pode ser inútil para outra.",
+    "nucleo-04.html:read:s0:p2": "A prevenção entra quando a medida permite agir antes do dano. O diagnóstico precoce entra quando ela identifica uma doença em estágio inicial. A avaliação individualizada de risco entra quando ela ajusta uma probabilidade para uma pessoa específica. Confundir esses papéis é o caminho mais curto para conclusões precipitadas.",
+    "nucleo-04.html:read:s1:title": "Biomarcadores com finalidade",
+    "nucleo-04.html:read:s1:p0": "Biomarcador é uma característica que pode ser medida e usada como sinal de um processo biológico ou de uma resposta. Pode ser uma proteína, uma alteração no DNA, uma contagem de células ou um padrão de imagem. O termo é amplo; o valor está na finalidade.",
+    "nucleo-04.html:read:s1:p1": "No câncer, biomarcadores ajudam a escolher tratamentos. O NCI explica que alguns tipos de tumor só respondem a certas terapias quando apresentam determinadas alterações. É o caso de alterações em EGFR que podem orientar o uso de inibidores específicos. A presença do biomarcador não garante resposta; a ausência pode evitar um tratamento com pouca chance de ajudar.",
+    "nucleo-04.html:read:s1:p2": "Fora do câncer, biomarcadores podem indicar risco de evoluir para uma condição ou acompanhar a resposta a uma intervenção. Em todos os casos, a interpretação depende da população estudada. O mesmo valor pode ter significados diferentes em pessoas de idades distintas ou com outras doenças.",
+    "nucleo-04.html:read:s2:title": "Risco é probabilidade em contexto",
+    "nucleo-04.html:read:s2:p0": "Quando um exame sugere risco aumentado, a pergunta imediata é: aumentado em relação a quê, e quanto? Use um exemplo hipotético. Em um grupo de 1.000 pessoas, 1 já teria o desfecho: risco inicial de 1/1.000, ou 0,1%. Se uma variante duplica esse risco, ele passa a 2/1.000, ou 0,2%. A razão de risco é 2, mas o aumento absoluto foi de apenas 1 caso em 1.000. Em outro grupo, com risco inicial de 20 em 100, o dobro chega a 40 em 100. O mesmo \"dobro\" significa coisas muito diferentes. O risco absoluto costuma ser mais compreensível.",
+    "nucleo-04.html:read:s2:p1": "Risco não é destino. Uma probabilidade descreve um grupo, não uma pessoa individual. Ela ajuda a decidir se vale acompanhar mais de perto, começar um exame de rastreamento antes ou mudar um fator modificável. Ela não diz que a doença vai acontecer.",
+    "nucleo-04.html:read:s2:p2": "A avaliação individualizada de risco combina a medida com idade, histórico familiar, resultados anteriores, outras doenças e escolhas de vida. É por isso que uma calculadora de risco não substitui conversa clínica. Ela organiza informações; não decide.",
+    "nucleo-04.html:read:s3:title": "Predizer é diferente de prever benefício",
+    "nucleo-04.html:read:s3:p0": "Uma medida pode prever quem tem mais chance de ter um evento sem dizer se uma intervenção vai ajudar essa pessoa. Para saber isso, é preciso comparar grupos com e sem a intervenção, em situações definidas. É a diferença entre prognóstico e predição terapêutica.",
+    "nucleo-04.html:read:s3:p1": "Um exemplo histórico ajuda. O estudo CAST testou antiarrítmicos que reduziam uma alteração associada a risco após infarto. Apesar da melhora no marcador, a mortalidade foi maior no grupo tratado. A lição não é que marcadores são inúteis. É que um desfecho substituto precisa ser validado antes de guiar conduta.",
+    "nucleo-04.html:read:s3:p2": "A mesma cautela vale para biomarcadores usados em decisões oncológicas. A presença de um alvo molecular torna uma terapia plausível. A demonstração de benefício vem de ensaios clínicos, com população, comparador e desfechos definidos.",
+    "nucleo-04.html:read:s4:title": "A decisão inclui alternativas e preferências",
+    "nucleo-04.html:read:s4:p0": "Mesmo quando a evidência é forte, ela não elimina escolhas. Uma opção pode reduzir um risco e aumentar outro. Pode ter custo, efeitos indesejados ou exigir acompanhamento mais intenso. Outra opção pode ser mais simples, porém menos eficaz em determinado grupo.",
+    "nucleo-04.html:read:s4:p1": "A decisão compartilhada não é deixar a pessoa sozinha com a responsabilidade. É garantir que ela compreenda o que se sabe, o que não se sabe, quais são as alternativas e o que cada uma significa para sua vida. O profissional contribui com a evidência; a pessoa contribui com seus valores e circunstâncias.",
+    "nucleo-04.html:read:s4:p2": "A conduta não é um reflexo automático do resultado. Ela é o ponto em que a medida encontra o contexto.",
+    "nucleo-04.html:closing:title": "O que fica desta leitura",
+    "nucleo-04.html:closing:p0": "As aplicações reais mostram o mesmo raciocínio em ação: terapias direcionadas, doenças raras e prevenção de risco cardiovascular. Em cada caso, identifica-se uma característica, demonstra-se que ela muda uma decisão e reconhecem-se os limites da indicação.",
+    "nucleo-04.html:deep:title": "Para aprofundar",
+    "nucleo-04.html:ref:0": "FDA–NIH Biomarker Working Group. BEST: Biomarkers, EndpointS and other Tools Glossary.",
+    "nucleo-04.html:ref:1": "NCI. Biomarker Testing for Cancer Treatment.",
+    "nucleo-04.html:ref:2": "Echt DS et al. Mortality and morbidity in patients receiving encainide, flecainide, or placebo: the Cardiac Arrhythmia Suppression Trial. NEJM, 1991.",
+    "nucleo-04.html:ref:3": "NICE. Shared decision making: Recommendations, NG197.",
+    "nucleo-04.html:ref:4": "MedlinePlus Genetics. Precision medicine and personalized medicine.",
+    "nucleo-04.html:ref:5": "CDC. ACCE Model Process for Evaluating Genetic Tests.",
+    "nucleo-06.html:read:s0:title": "Exemplos não são promessas gerais",
+    "nucleo-06.html:read:s0:p0": "Agora entram casos concretos. Eles servem para mostrar como uma informação biológica pode mudar uma decisão, e também para mostrar onde a decisão depende da situação clínica.",
+    "nucleo-06.html:read:s0:p1": "O primeiro exemplo vem do câncer de mama. Alguns tumores apresentam uma proteína chamada HER2 na superfície das células. Exames de patologia medem essa proteína ou contam as cópias do gene que a codifica. O NCI explica que a característica pode orientar terapias que reconhecem o alvo. Em estudos clínicos, terapias anti-HER2 reduziram recaídas e melhoraram desfechos em tumores HER2-positivos. Um resultado positivo orienta, sem assegurar resposta; um negativo não encerra outras opções. O exame identifica uma característica do tumor, não uma promessa.",
+    "nucleo-06.html:read:s0:p2": "O mesmo raciocínio aparece em câncer de pulmão com alterações em EGFR. Ensaios clínicos compararam terapias direcionadas em grupos definidos por essas alterações. Resultados como os do estudo FLAURA mostraram diferenças em desfechos de grupo. Isso não significa que toda pessoa com alteração em EGFR terá o mesmo resultado. Significa que a característica ajuda a escolher entre opções em um contexto estudado.",
+    "nucleo-06.html:read:s0:p3": "A indicação importa. Uma terapia pode ser avaliada em câncer avançado e não ter evidência para estágios iniciais. Pode ser aprovada em um país e não em outro. Pode existir sem estar disponível no sistema de saúde local. Mostrar o exemplo é diferente de oferecê-lo.",
+    "nucleo-06.html:read:s1:title": "Doenças raras e o tempo até o diagnóstico",
+    "nucleo-06.html:read:s1:p0": "Uma doença rara pode levar anos para ser identificada. Os sintomas são diversos, os exames comuns podem ser normais e poucos profissionais encontram aquele quadro na prática. O sequenciamento ajuda quando há uma hipótese clínica e quando a variante encontrada é interpretada com cuidado.",
+    "nucleo-06.html:read:s1:p1": "Nem toda variante rara é a causa da doença. A classificação pode mudar com novas evidências. Um resultado negativo reduz hipóteses, mas pode deixar a pergunta em aberto. Aqui, o diagnóstico precoce depende tanto da tecnologia quanto da organização do cuidado: quem pede o exame, como o resultado é lido e o que acontece depois.",
+    "nucleo-06.html:read:s1:p2": "A prevenção também aparece, mas de forma diferente. Em algumas doenças hereditárias, identificar uma variante em uma pessoa pode permitir acompanhar familiares que tenham a mesma característica. Isso exige consentimento, aconselhamento e respeito à privacidade. O dado nunca pertence apenas à pessoa examinada.",
+    "nucleo-06.html:read:s2:title": "Risco cardiovascular e prevenção",
+    "nucleo-06.html:read:s2:p0": "A hipercolesterolemia familiar mostra como um mecanismo conhecido muda a prevenção. Variantes em genes como LDLR, APOB, PCSK9 ou LDLRAP1 prejudicam a remoção de lipoproteínas de baixa densidade do sangue. O colesterol fica alto desde cedo e pode se depositar nas paredes das artérias coronarianas, aumentando o risco de doença cardíaca em idade jovem. Em geral, as formas associadas a LDLR, APOB ou PCSK9 têm herança dominante, e uma cópia alterada pode causar a condição. A forma associada a LDLRAP1 tem herança recessiva e costuma exigir duas cópias alteradas.",
+    "nucleo-06.html:read:s2:p1": "Aqui, o diagnóstico precoce tem efeito prático. Identificar a condição permite acompanhar colesterol e risco cardiovascular antes do primeiro evento e estender a investigação a familiares, com consentimento e aconselhamento. A prevenção combina informação genética, medida de colesterol, histórico familiar e fatores modificáveis. Uma variante aumenta uma probabilidade; ela não escreve o desfecho.",
+    "nucleo-06.html:read:s3:title": "Terapias gênicas e edição",
+    "nucleo-06.html:read:s3:p0": "A doença falciforme mostra uma aplicação concreta de edição genética. O rótulo da CASGEVY, aprovado pelo FDA, descreve uma terapia autóloga: células-tronco do próprio paciente são coletadas, editadas fora do corpo e reinfundidas. A edição atinge uma região reguladora do gene BCL11A em células da linhagem vermelha. Com menos BCL11A, as células voltam a produzir mais hemoglobina fetal, que interfere na formação das fibras de HbS.",
+    "nucleo-06.html:read:s3:p1": "O estudo clínico descrito no rótulo avaliou 31 pessoas com doença falciforme e acompanhamento suficiente. Vinte e nove delas não tiveram crises vaso-oclusivas graves por pelo menos 12 meses consecutivos dentro do período avaliado. O resultado é expressivo, mas não é universal: a terapia exige coleta de células, condicionamento da medula e acompanhamento, e o rótulo registra reações adversas relevantes. O FDA também aprovou a mesma plataforma para beta-talassemia dependente de transfusão, em indicação definida.",
+    "nucleo-06.html:read:s3:p2": "Uma terapia autorizada para uma doença não pode ser estendida automaticamente a outra semelhante. Mudar uma função biológica exige entender o sistema em que ela atua. Pergunte sempre para quem, para qual condição, em que país e com que evidência. Sem essas quatro informações, uma manchete sobre avanço genético diz pouco.",
+    "nucleo-06.html:closing:title": "O que fica desta leitura",
+    "nucleo-06.html:closing:p0": "As camadas seguintes ampliam o quadro. Mesmo com um bom exame e uma terapia disponível, o resultado depende do estado da célula, da idade, do ambiente e de outras camadas que não aparecem na sequência do DNA.",
+    "nucleo-06.html:deep:title": "Para aprofundar",
+    "nucleo-06.html:ref:0": "NCI. Biomarker Testing for Cancer Treatment.",
+    "nucleo-06.html:ref:1": "Ramalingam SS et al. Overall Survival with Osimertinib in Untreated, EGFR-Mutated Advanced NSCLC. NEJM, 2020. PMID 31751012.",
+    "nucleo-06.html:ref:2": "NCI. Osimertinib Improves Survival in Advanced Lung Cancer with EGFR Mutations.",
+    "nucleo-06.html:ref:3": "MedlinePlus Genetics. Familial hypercholesterolemia.",
+    "nucleo-06.html:ref:4": "FDA. CASGEVY, prescribing information, STN 125787.",
+    "nucleo-06.html:ref:5": "NIDDK. Monogenic Diabetes (MODY and Neonatal Diabetes Mellitus).",
+    "nucleo-06.html:ref:6": "MedlinePlus Genetics. Genetic Testing.",
+    "nucleo-06.html:ref:7": "NHGRI. Pharmacogenomics Fact Sheet.",
+    "nucleo-07.html:read:s0:title": "Mesmo DNA, leituras diferentes",
+    "nucleo-07.html:read:s0:p0": "Uma célula do olho e uma célula do fígado têm as mesmas instruções no núcleo. Ainda assim, fabricam proteínas diferentes e realizam funções diferentes. O que muda não é a sequência, mas quais partes dela são usadas.",
+    "nucleo-07.html:read:s0:p1": "O conjunto de marcas químicas que ajuda a decidir quais genes ficam ativos chama-se epigenoma. O NHGRI explica que essas marcas não alteram a ordem das bases do DNA. Elas mudam o modo como a célula usa as instruções. Algumas são mantidas quando a célula se divide. Outras mudam ao longo da vida.",
+    "nucleo-07.html:read:s0:p2": "A epigenética virou uma palavra frequente em manchetes. Vale manter a definição estreita. Ela estuda marcas sobre o genoma, não uma força misteriosa que reescreve o destino. Marcas podem influenciar a atividade dos genes, e o ambiente pode influenciar algumas marcas. Isso não quer dizer que todo hábito mude todo gene, nem que uma marca observada em um tecido valha para todos os tecidos.",
+    "nucleo-07.html:read:s1:title": "Ouvir os genes em atividade",
+    "nucleo-07.html:read:s1:p0": "O transcriptoma é o conjunto de RNAs presentes em uma amostra em determinado momento. Ele funciona como uma fotografia da atividade celular. Se um gene está sendo lido, seu RNA aparece. Se não está, não aparece, ou aparece em pequena quantidade.",
+    "nucleo-07.html:read:s1:p1": "Essa informação ajuda a comparar tecidos, momentos de desenvolvimento ou respostas a um tratamento. Também ajuda a investigar como uma célula muda quando recebe um sinal. Mas o transcriptoma não descreve o potencial permanente do organismo. Ele descreve o que estava ativo quando a amostra foi colhida.",
+    "nucleo-07.html:read:s1:p2": "A quantidade de RNA também não garante a quantidade de proteína. A célula controla quantas proteínas são fabricadas, por quanto tempo e em que lugar. Entre a leitura do gene e a proteína funcional existem várias etapas de ajuste.",
+    "nucleo-07.html:read:s2:title": "Proteínas e sinais",
+    "nucleo-07.html:read:s2:p0": "Proteínas realizam grande parte do trabalho celular. Elas formam estruturas, transportam moléculas, transmitem sinais e catalisam reações. O conjunto de proteínas de uma célula é chamado de proteoma. Estudá-lo ajuda a entender o que a célula está fazendo, não apenas o que ela poderia fazer.",
+    "nucleo-07.html:read:s2:p1": "Mudanças pequenas na proteína podem alterar sua função. Uma enzima pode trabalhar mais ou menos. Um receptor pode mudar de forma. Uma proteína de transporte pode levar menos substância para dentro da célula. Esses efeitos não aparecem na sequência do DNA sozinha. Aparecem quando se observa a molécula em funcionamento.",
+    "nucleo-07.html:read:s2:p2": "Aqui está a ponte com a farmacogenômica. O DNA ajuda a explicar a proteína. A proteína ajuda a explicar a resposta da célula. A célula ajuda a explicar o que acontece no organismo.",
+    "nucleo-07.html:read:s3:title": "Metabólitos e vestígios",
+    "nucleo-07.html:read:s3:p0": "Metabólitos são produtos das reações químicas do organismo. Glicose, aminoácidos, lipídios e muitas outras moléculas circulam no sangue e nos tecidos. Seus níveis refletem o que está acontecendo em um momento. O conjunto desses produtos é chamado de metaboloma.",
+    "nucleo-07.html:read:s3:p1": "Uma alteração no metaboloma pode sinalizar uma doença, uma resposta a medicamento ou uma mudança de hábito. Ela também pode ser transitória. Um exame colhido depois de uma refeição não equivale ao mesmo exame em jejum. Contexto importa tanto aqui quanto na leitura do RNA.",
+    "nucleo-07.html:read:s4:title": "Microbioma e ambiente",
+    "nucleo-07.html:read:s4:p0": "O corpo humano abriga comunidades de microrganismos, especialmente no intestino. O conjunto desses seres e de seus genes é chamado de microbioma. Ele participa da digestão, produz substâncias que influenciam o organismo e interage com o sistema imunológico.",
+    "nucleo-07.html:read:s4:p1": "Não existe um microbioma universal ideal. A composição varia entre pessoas e muda com alimentação, medicamentos, idade e doenças. Estudos associam padrões do microbioma a diferentes condições, mas associação não é causa demonstrada. A área é promissora e ainda cheia de perguntas abertas.",
+    "nucleo-07.html:read:s4:p2": "Ambiente, no sentido amplo, inclui o que a pessoa come, respira, toca e vive. Inclui também acesso a cuidado, estresse, sono e exposição a poluentes. O NHGRI observa que fatores de estilo de vida e exposições podem alterar marcas epigenéticas. Isso ajuda a explicar por que duas pessoas com sequências parecidas podem ter trajetórias diferentes.",
+    "nucleo-07.html:read:s5:title": "Camadas que se somam",
+    "nucleo-07.html:read:s5:p0": "Nenhuma camada substitui as outras. Veja um único caso para unir todas elas: a resposta a um medicamento para colesterol. O DNA pode conter uma variante em SLCO1B1, gene que codifica um transportador de substâncias para o fígado. O RNA mede quanto desse transportador a célula está fabricando. A proteína na membrana determina quanto do fármaco entra na célula. O metabólito no sangue mostra a exposição resultante. O ambiente entra com a alimentação, outros medicamentos, a idade e a função hepática.",
+    "nucleo-07.html:read:s5:p1": "Uma variante no DNA ajuda a explicar o transportador, mas não prevê tudo. A mesma informação genética pode ter efeitos diferentes em pessoas com outras drogas no esquema ou com o fígado em condição distinta. A avaliação individualizada de risco combina as camadas para responder a uma pergunta concreta, sem escolher uma delas como explicação definitiva. Uma marca epigenética medida no sangue pode não representar o cérebro; um RNA medido hoje pode mudar amanhã; uma proteína alterada pode ser consequência, não causa.",
+    "nucleo-07.html:closing:title": "O que fica desta leitura",
+    "nucleo-07.html:closing:p0": "A computação entra nesta história. Grandes conjuntos de dados podem reunir essas camadas, mas também podem amplificar erros. A pergunta passa a ser como transformar tanta informação em algo interpretável e útil.",
+    "nucleo-07.html:deep:title": "Para aprofundar",
+    "nucleo-07.html:ref:0": "NHGRI. Epigenomics Fact Sheet.",
+    "nucleo-07.html:ref:1": "NHGRI. Transcriptoma, glossário.",
+    "nucleo-07.html:ref:2": "EMBL-EBI. Proteomics: an introduction.",
+    "nucleo-07.html:ref:3": "MedlinePlus Genetics. Can genes be turned on and off in cells?",
+    "nucleo-07.html:ref:4": "NHGRI. Pharmacogenomics Fact Sheet.",
+    "nucleo-08.html:read:s0:title": "Quantidade não é qualidade",
+    "nucleo-08.html:read:s0:p0": "O que importa é como os dados foram coletados, rotulados e documentados. Um campo vazio pode significar que o exame não foi feito, que o resultado não foi registrado ou que a pessoa não teve acesso. Não significa, por si só, ausência de doença.",
+    "nucleo-08.html:read:s0:p1": "Metadados são informações sobre o dado: quando ele foi medido, com que método, em qual população e sob quais condições. Sem metadados, uma medida perde parte do sentido. Em genética, isso vale para sequências, exames de imagem, prontuários e resultados de laboratório.",
+    "nucleo-08.html:read:s0:p2": "A qualidade entra diretamente na prevenção e na avaliação de risco. Se um modelo aprende com dados de pessoas que tiveram acesso a exame, ele pode subestimar risco em quem nunca foi examinado. Um sistema usado para decidir quem recebe rastreamento pode reproduzir essa diferença. Antes de perguntar quão sofisticado é o modelo, pergunte de onde vieram os dados.",
+    "nucleo-08.html:read:s1:title": "Da leitura bruta ao resultado interpretável",
+    "nucleo-08.html:read:s1:p0": "Sequenciadores produzem leituras curtas. Transformá-las em uma lista de variantes exige várias etapas: controle de qualidade, alinhamento, chamada de variantes, anotação e revisão. Cada etapa tem parâmetros. Mudanças pequenas no processo podem gerar resultados diferentes a partir da mesma amostra.",
+    "nucleo-08.html:read:s1:p1": "A bioinformática é a área que constrói e opera essas etapas. Não é um acessório opcional. Sem ela, o dado bruto não se torna informação clínica. Um pipeline bem documentado permite repetir a análise e entender divergências. Um pipeline sem registro transforma o resultado em caixa-preta.",
+    "nucleo-08.html:read:s1:p2": "O mesmo raciocínio vale para imagens e sinais. Um algoritmo pode contar células em uma lâmina ou medir uma estrutura em uma ressonância. O número obtido depende do treino, do equipamento e da população usada no desenvolvimento. Resultado reproduzível não é o mesmo que resultado correto em qualquer contexto.",
+    "nucleo-08.html:read:s2:title": "O que a IA faz, e o que ela não faz",
+    "nucleo-08.html:read:s2:p0": "Inteligência artificial, aqui, significa um conjunto de métodos que encontram padrões em dados. Um modelo pode classificar imagens, priorizar variantes para revisão ou estimar probabilidades. Ele não entende a doença como um profissional entende, não examina a pessoa e não assume responsabilidade pela decisão.",
+    "nucleo-08.html:read:s2:p1": "Cada modelo deve ser avaliado na tarefa específica para a qual foi proposto. Na prática, a bioinformática já ajuda a anotar variantes, priorizar aquelas que merecem revisão, alinhar leituras, integrar dados de imagem e aproximar ensaios clínicos de pacientes com determinado biomarcador. Sistemas de IA são testados para classificar imagens, detectar padrões em prontuários e apoiar o acompanhamento de sinais vitais. Nenhum desses usos autoriza o modelo a decidir sozinho.",
+    "nucleo-08.html:read:s2:p2": "O estudo de Zech e colaboradores, publicado em 2018 na PLOS Medicine, mostra por quê. Os pesquisadores treinaram modelos para detectar pneumonia em radiografias de três sistemas hospitalares. O desempenho interno superou o externo em três de cinco comparações naturais. Os modelos identificavam o hospital de origem com mais de 99% de acerto em dois dos conjuntos, e a diferença de prevalência de pneumonia entre hospitais ajudava a explicar as previsões. Quando os pesquisadores igualaram a prevalência, o resultado externo ficou estável; quando criaram uma diferença de dez vezes, o desempenho interno melhorou, mas o externo não. A lição não é que o modelo era \"bom em subgrupos\". É que ele podia estar usando marcas do hospital, não apenas sinais da pneumonia.",
+    "nucleo-08.html:read:s2:p3": "A validação externa é a etapa em que o modelo é testado em dados que não foram usados no treino, de preferência em outra instituição ou população. Sem isso, há risco de o modelo ter apenas decorado o exemplo. A checagem de viés pergunta quem ficou de fora e se o erro se concentra em determinado grupo.",
+    "nucleo-08.html:read:s3:title": "Supervisão é parte do sistema",
+    "nucleo-08.html:read:s3:p0": "A OMS publicou orientações sobre ética e governança da IA em saúde. Entre as preocupações estão privacidade, inclusão, transparência e responsabilização. Uma ferramenta usada no cuidado precisa de dados protegidos, avaliação contínua e uma pessoa responsável pela interpretação.",
+    "nucleo-08.html:read:s3:p1": "Na prática, isso significa que o resultado de um modelo entra como apoio. Ele pode sugerir exame, priorizar uma lista ou chamar atenção para uma mudança. A decisão final considera a conversa com a pessoa, o histórico clínico e as alternativas disponíveis. Se o modelo erra, alguém precisa perceber e corrigir.",
+    "nucleo-08.html:read:s3:p2": "A prevenção e o diagnóstico precoce podem se beneficiar dessas ferramentas quando elas ajudam a encontrar sinais antes. O risco é confundir agilidade com acerto. Um alerta precoce que gera muitos falsos positivos pode sobrecarregar o sistema e afastar pessoas de exames mais úteis.",
+    "nucleo-08.html:closing:title": "O que fica desta leitura",
+    "nucleo-08.html:closing:p0": "A etapa seguinte pergunta o que acontece quando essas informações são usadas sem cuidado. Privacidade, consentimento, acesso desigual e interpretação equivocada fazem parte do mesmo problema. Dado útil não é dado sem consequência.",
+    "nucleo-08.html:deep:title": "Para aprofundar",
+    "nucleo-08.html:ref:0": "Nature. Genomic data in the All of Us Research Program.",
+    "nucleo-08.html:ref:1": "WHO. Ethics and governance of artificial intelligence for health.",
+    "nucleo-08.html:ref:2": "PLOS Medicine. Variable generalization performance of a deep learning model.",
+    "nucleo-08.html:ref:3": "HL7. FHIR Overview.",
+    "nucleo-08.html:ref:4": "PubMed. Accurate proteome-wide missense variant effect prediction with AlphaMissense.",
+    "nucleo-09.html:read:s0:title": "O exame fala também da família",
+    "nucleo-09.html:read:s0:p0": "Parentes compartilham parte da sequência. Uma variante encontrada em uma pessoa pode ajudar a interpretar o risco de um filho, de um irmão ou de um primo. Isso cria uma situação delicada: a informação que ajuda uma pessoa também pode dizer algo sobre outra que não pediu o exame.",
+    "nucleo-09.html:read:s0:p1": "O NHGRI observa que dados genômicos podem ser armazenados por muito tempo, reinterpretados no futuro elevantar questões de privacidade. A reidentificação é possível quando se combinam informações aparentemente anônimas. Um estudo mostrou que era possível inferir sobrenomes a partir de determinados dados genômicos públicos. Anonimizar nunca é garantia absoluta.",
+    "nucleo-09.html:read:s0:p2": "A consequência prática é simples. Antes de pedir um exame, vale perguntar quem terá acesso ao resultado, por quanto tempo e com que finalidade. A resposta não cabe apenas no laudo. Cabe também nas regras do serviço e na conversa com a pessoa.",
+    "nucleo-09.html:read:s1:title": "Consentimento é compreensão",
+    "nucleo-09.html:read:s1:p0": "Consentimento informado não é só uma assinatura. O NHGRI descreve um processo contínuo, no qual a pessoa entende o que será feito, quais resultados podem aparecer, como os dados serão guardados e o que acontecerá se ela decidir parar. Em genética, esse processo é mais complexo porque os resultados podem ser inesperados e mudar de sentido com o tempo.",
+    "nucleo-09.html:read:s1:p1": "Uma pessoa pode consentir em fazer um exame para investigar uma doença específica. Isso não autoriza automaticamente qualquer uso futuro do material. Finalidade, armazenamento e compartilhamento são perguntas separadas. Uma autorização dada hoje pode não cobrir uma pesquisa criada amanhã.",
+    "nucleo-09.html:read:s1:p2": "Consentimento de qualidade exige linguagem compreensível e tempo para decidir. Exige também a possibilidade de recusar sem prejuízo. Quando essas condições faltam, o registro do consentimento pode existir, mas o entendimento não.",
+    "nucleo-09.html:read:s2:title": "Respostas que ninguém pediu",
+    "nucleo-09.html:read:s2:p0": "Um exame amplo pode revelar uma variante sem relação com o motivo da busca. São os achados incidentais ou secundários. Alguns têm utilidade clínica reconhecida; outros não. Nem todo achado deve virar conduta.",
+    "nucleo-09.html:read:s2:p1": "O ACMG mantém uma lista de genes para os quais determinados achados secundários são considerados reportáveis em exames de exoma e genoma. A lista é uma política profissional, não uma regra automática para todo exame. A decisão de devolver ou não um resultado depende do contexto, da validação e da conversa com a pessoa.",
+    "nucleo-09.html:read:s2:p2": "Aqui aparece de novo a diferença entre diagnóstico precoce e antecipação de risco. Um achado secundário pode indicar probabilidade aumentada de uma condição. Isso não é o mesmo que diagnosticar a doença. Pode justificar confirmação e acompanhamento, não alarme.",
+    "nucleo-09.html:read:s3:title": "Rótulos e desigualdade",
+    "nucleo-09.html:read:s3:p0": "Uma probabilidade genética pode ser usada de forma equivocada como rótulo. Isso já aconteceu em contextos de discriminação e continua sendo risco em seguros, emprego e serviços. O cuidado é redobrar a interpretação: uma variante descreve uma possibilidade biológica em contexto, não o valor de uma pessoa.",
+    "nucleo-09.html:read:s3:p1": "O acesso também faz parte do problema. Um exame que existe não chega a todos. Regiões remotas, custo, falta de profissionais e ausência de cobertura limitam o uso. A prevenção personalizada pode ampliar desigualdades se apenas parte da população tiver acesso ao que já é conhecido.",
+    "nucleo-09.html:read:s3:p2": "A representatividade dos dados é outra peça. Bancos genômicos historicamente incluíram mais pessoas de ascendência europeia. Modelos treinados nesses bancos podem funcionar pior para populações sub-representadas. Isso afeta a avaliação individualizada de risco e a qualidade das previsões.",
+    "nucleo-09.html:read:s3:p3": "No Brasil, a Lei Geral de Proteção de Dados (Lei 13.709/2018) classifica o dado genético como dado pessoal sensível. Isso exige cuidado adicional com finalidade, segurança e compartilhamento. O consentimento é uma das bases legais previstas, não a única. A lei também prevê hipóteses como cumprimento de obrigação legal, execução de políticas públicas e realização de estudos por órgão de pesquisa, com regras próprias para dados sensíveis. A orientação da ANPD sobre pesquisa acadêmica registra que estudos conduzidos por órgãos de pesquisa podem usar dados sensíveis sem consentimento, desde que respeitadas as condições legais. Isso não autoriza uso arbitrário: finalidade definida, minimização e proteção continuam obrigatórias.",
+    "nucleo-09.html:read:s3:p4": "A incorporação de tecnologias no SUS passa por avaliação de órgãos como a Conitec. A decisão considera evidência, custo e impacto no sistema. É uma forma de perguntar se uma opção realmente melhora o cuidado para a população atendida.",
+    "nucleo-09.html:read:s4:title": "Limites que fazem parte do conteúdo",
+    "nucleo-09.html:read:s4:p0": "Dizer o que não se sabe é parte da informação. Uma variante de significado incerto continua incerta. Um risco aumentado continua probabilidade. Um resultado negativo não encerra uma história clínica quando os sinais persistem.",
+    "nucleo-09.html:read:s4:p1": "A ética aqui não é um anexo no fim do percurso. Ela aparece desde a escolha da amostra, passa pelo consentimento, pelo laudo, pelo acesso e pela interpretação. Cada etapa pode ampliar o benefício ou o dano.",
+    "nucleo-09.html:closing:title": "O que fica desta leitura",
+    "nucleo-09.html:closing:p0": "O núcleo final pergunta como separar o que já existe, o que está em pesquisa e o que ainda é expectativa. A mesma cautela se aplica: uma tecnologia promissora só se torna cuidado quando há evidência, indicação e acesso.",
+    "nucleo-09.html:deep:title": "Para aprofundar",
+    "nucleo-09.html:ref:0": "NHGRI. Informed Consent.",
+    "nucleo-09.html:ref:1": "NHGRI. Special Considerations for Genomics Research.",
+    "nucleo-09.html:ref:2": "Gymrek M et al. Identifying personal genomes by surname inference. Science, 2013. PMID 23329047.",
+    "nucleo-09.html:ref:3": "ACMG. ACMG SF v3.3 secondary findings list.",
+    "nucleo-09.html:ref:4": "Conitec. Conheça a Conitec.",
+    "nucleo-09.html:ref:5": "Presidência da República. Lei nº 13.709/2018, LGPD.",
+    "nucleo-09.html:ref:6": "ANPD. Tratamento de dados pessoais para fins acadêmicos.",
+    "nucleo-09.html:ref:7": "Nature. Genomic data in the All of Us Research Program.",
+    "nucleo-10.html:read:s0:title": "Futuro não é uma única coisa",
+    "nucleo-10.html:read:s0:p0": "Há tratamentos já aprovados para indicações definidas. Há intervenções em ensaios clínicos, com resultados promissores e perguntas ainda abertas. Há ideias que existem principalmente como expectativa, sem demonstração suficiente.",
+    "nucleo-10.html:read:s0:p1": "A distinção não é detalhe de vocabulário. Ela muda o que uma pessoa pode esperar de uma consulta. Uma terapia aprovada para uma condição específica pode ajudar em certos casos. A mesma terapia pode não ter evidência para outra condição semelhante. Uma descoberta publicada pode levar anos até se tornar cuidado disponível.",
+    "nucleo-10.html:read:s0:p2": "A medicina personalizada avançou justamente onde conseguiu fazer essa separação. Ela não promete que todo dado genético vira tratamento. Ela pergunta quais dados melhoram uma decisão, em que população e com que segurança.",
+    "nucleo-10.html:read:s1:title": "O que já existe",
+    "nucleo-10.html:read:s1:p0": "Algumas aplicações são hoje parte da prática em contextos definidos. Terapias anti-HER2 em tumores com esse marcador, testagem de CYP2C19 antes de certos antiplaquetários e acompanhamento de famílias com hipercolesterolemia familiar são exemplos concretos. Nenhum deles funciona para todas as pessoas nem em todas as situações.",
+    "nucleo-10.html:read:s1:p1": "O que chamamos de estabelecido depende de evidência acumulada, aprovação regulatória e orientações profissionais. Mesmo assim, a indicação precisa ser respeitada. Um exame útil em um cenário pode não ter valor em outro. Uma terapia aprovada em um país pode não estar disponível em outro.",
+    "nucleo-10.html:read:s1:p2": "A prevenção e o diagnóstico precoce aparecem aqui de forma concreta. Quando uma condição hereditária é identificada, parentes podem ser acompanhados antes do aparecimento de sintomas. Quando um biomarcador tumoral é conhecido, a terapia pode ser escolhida com mais precisão. São ganhos reais, mas limitados ao que foi demonstrado.",
+    "nucleo-10.html:read:s2:title": "Organoides e modelos de doença",
+    "nucleo-10.html:read:s2:p0": "Organoides são estruturas tridimensionais crescidas em laboratório a partir de células e que reproduzem parte da organização de um tecido. Podem conservar características do paciente do qual as células vieram. Isso permite testar respostas a medicamentos em um modelo mais próximo do tecido humano do que uma cultura plana.",
+    "nucleo-10.html:read:s2:p1": "Um exemplo concreto vem da fibrose cística: organoides derivados de células do reto de pacientes foram usados para testar respostas a moduladores da proteína CFTR. Outros trabalhos usaram organoides de tumores gastrointestinais para comparar respostas a tratamentos. O limite é importante. Um organoide não é um órgão completo. Ele não reproduz todos os sistemas do corpo, nem a circulação, nem o ambiente hormonal, nem a resposta imunológica inteira. Uma resposta observada no modelo é uma pista para investigação, não uma garantia de que o mesmo acontecerá na pessoa.",
+    "nucleo-10.html:read:s2:p2": "A utilidade está justamente no meio do caminho. Organoides podem reduzir buscas iniciais e ajudar a formular hipóteses. Ainda precisam de validação clínica antes de orientar conduta.",
+    "nucleo-10.html:read:s3:title": "Biópsia líquida",
+    "nucleo-10.html:read:s3:p0": "Biópsia líquida é um exame que procura sinais de uma doença em sangue ou outro fluido. Em oncologia, pode detectar DNA tumoral circulante. Isso pode ajudar quando uma biópsia tradicional é difícil ou quando é preciso acompanhar mudanças ao longo do tempo, por exemplo após um tratamento. O NCI descreve esse uso no contexto de diagnóstico e acompanhamento de câncer.",
+    "nucleo-10.html:read:s3:p1": "O resultado também tem limites. Se o tumor liberou pouco material, o exame pode não detectar uma alteração que existe. Uma alteração encontrada no sangue pode vir de diferentes fontes. O exame é uma janela parcial, não uma visão completa do tumor.",
+    "nucleo-10.html:read:s3:p2": "Aqui se repete a lição do núcleo anterior. Medir antes e medir de novo pode ser mais útil do que uma única medida. O acompanhamento seriado transforma um valor em trajetória. A avaliação individualizada de risco usa essa trajetória para decidir se é preciso agir.",
+    "nucleo-10.html:read:s4:title": "Terapias individualizadas",
+    "nucleo-10.html:read:s4:p0": "Algumas terapias são pensadas para uma alteração molecular específica. Outras usam células do próprio paciente. Em todos os casos, a pergunta sobre indicação continua. Para quem foi estudada? Que evidência de benefício existe? Quais são os riscos e o custo?",
+    "nucleo-10.html:read:s4:p1": "A edição genética amplia esse horizonte, mas também exige cuidado. Corrigir uma sequência ou mudar a expressão de um gene pode ter efeitos em mais de um tecido. Uma autorização em uma doença não autoriza automaticamente a mesma estratégia em outra.",
+    "nucleo-10.html:read:s4:p2": "O futuro, portanto, não é uma linha reta de descobertas para tratamentos. É um filtro. Cada candidato precisa passar por mecanismo, segurança, benefício, indicação, fabricação e acesso.",
+    "nucleo-10.html:read:s5:title": "Gêmeo digital e medicina em tempo real",
+    "nucleo-10.html:read:s5:p0": "Modelos computacionais que integram imagem, genoma e histórico clínico são chamados, de forma informal, de gêmeos digitais. Podem simular cenários e ajudar a explorar decisões, por exemplo combinando glicemia registrada, dados genéticos e histórico de medicamentos para testar hipóteses sobre um esquema. Essa aplicação ainda é pesquisa em muitos cenários. Nenhum modelo contém todas as variáveis de uma vida. Ambiente, adesão ao tratamento, acesso ao cuidado e escolhas pessoais ficam fora da simulação.",
+    "nucleo-10.html:read:s5:p1": "A medicina em tempo real combina medições repetidas com decisões ajustadas. Sensores, exames seriados e registros eletrônicos podem mostrar tendências. Isso é útil quando a tendência muda uma conduta. Pode ser ruim quando gera alertas sem significado clínico.",
+    "nucleo-10.html:read:s5:p2": "O critério para examinar uma novidade continua o mesmo: o que ela muda na decisão, para quem, com que evidência e a que custo? Se a resposta for vaga, a novidade ainda é promessa.",
+    "nucleo-10.html:closing:title": "O que fica desta leitura",
+    "nucleo-10.html:closing:p0": "O percurso começa com a pergunta sobre por que somos diferentes e termina com a pergunta sobre o que fazer com essa diferença. A ideia central é simples: informação biológica só se torna cuidado quando passa por evidência, contexto e conversa.",
+    "nucleo-10.html:deep:title": "Para aprofundar",
+    "nucleo-10.html:ref:0": "WHO. Ethics and governance of artificial intelligence for health.",
+    "nucleo-10.html:ref:1": "Nature. The Tabula Sapiens: a multiple-organ, single-cell transcriptomic atlas of humans.",
+    "nucleo-10.html:ref:2": "Cell. Personal Omics Profiling Reveals Dynamic Molecular and Medical Phenotypes.",
+    "nucleo-10.html:ref:3": "Ministério da Saúde. Genomas Brasil.",
+    "nucleo-10.html:ref:4": "PubMed. Rectal organoids enable personalized treatment of cystic fibrosis.",
+    "nucleo-10.html:ref:5": "PMC. Patient-derived organoids model treatment response of metastatic gastrointestinal cancers.",
+    "nucleo-02.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-03.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-04.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-06.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-07.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-08.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-09.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-10.html:deep:0:title": "Para aprofundar no Atlas integral",
+    "nucleo-08.html:read:s2:p4": "Na descoberta de medicamentos, modelos como o AlphaFold podem prever a forma tridimensional de uma proteína a partir da sequência. A forma prevista ajuda a investigar como uma molécula poderia interagir com a proteína. A interação e seus efeitos precisam ser testados em laboratório.",
+    "nucleo-08.html:ref:5": "EMBL-EBI. Accessible 3D protein models to accelerate scientific discovery.",
+    "equipe.html:m5:materiais": "O Atlas reúne a leitura científica e os registros de pesquisa e revisão. Consulte as fontes e os créditos das imagens.",
+    "vitrine.html:m5:equipe:titulo": "Equipe",
+    "vitrine.html:m5:equipe:descricao": "Quem participa da pesquisa e da apresentação.",
+    "vitrine.html:m5:galeria:titulo": "Galeria",
+    "vitrine.html:m5:galeria:descricao": "Fotografias da preparação e da apresentação da mostra.",
+    "vitrine.html:m5:videos:titulo": "Vídeos",
+    "vitrine.html:m5:videos:descricao": "Página do acervo audiovisual.",
+    "vitrine.html:m5:fontes:titulo": "Fontes e créditos",
+    "vitrine.html:m5:fontes:descricao": "Referências científicas e autoria das imagens.",
+    "vitrine.html:m5:percorrer": "Explorar os dez núcleos",
+    "vitrine.html:m5:visita": "Quando e onde",
+    "vitrine.html:m5:visita:descricao": "Consulte os dados da apresentação presencial.",
+    "vitrine.html:m5:leitura": "Comece pelo DNA",
+    "vitrine.html:m5:leitura:descricao": "O primeiro núcleo parte das diferenças entre as pessoas e chega ao DNA e aos cromossomos.",
+    "vitrine.html:legenda:capa": "Estrutura do DNA · modelo do Atlas com dados do PDB 1BNA",
+    "vitrine.html:legenda:pareamento": "Pareamento de bases do DNA · OpenStax",
+    "equipe.html:participantes:titulo": "Participantes",
+    "nucleo-05.html:figure:05a:caption": "A mesma dose pode produzir efeitos diferentes. DNA, idade, outros medicamentos e hábitos participam da resposta.",
+    "nucleo-05.html:figure:05b:caption": "O clopidogrel precisa passar pelo fígado. Lá, enzimas preparam a forma que vai atuar no sangue.",
+    "nucleo-05.html:figure:05c:caption": "Uma variante é uma forma diferente do mesmo gene. Ela pode mudar a enzima, e a enzima pode mudar a quantidade de metabólito ativo. Esquema sem escala.",
+    "nucleo-05.html:figure:05d:caption": "O produto ativo do clopidogrel liga-se ao receptor da plaqueta e reduz a adesão entre células."
+  },
+  "images": {
+    "exposicao.html:image:000": {
+      "src": "assets/images/editorial/cena-01-celula.webp",
+      "alt": "Célula humana: esquema de organelas, OpenStax",
+      "credit": "OpenStax / Oregon State University; legenda original “Prototypical Human Cell”",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/cytoplasm-and-cellular-organelles/"
+    },
+    "exposicao.html:image:001": {
+      "src": "assets/images/editorial/cena-02-tecidos.webp",
+      "alt": "Tipos de tecido humano, OpenStax",
+      "credit": "OpenStax / Oregon State University; micrografias cedidas pelos Regents of the University of Michigan Medical School (2012)",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/types-tissues/"
+    },
+    "exposicao.html:image:002": {
+      "src": "assets/images/editorial/cena-03-cromatina.webp",
+      "alt": "Nucleossomo e micrografia, OpenStax",
+      "credit": "OpenStax; crédito da micrografia: modification of work by Chris Woodcock",
+      "license": "CC BY-NC-SA 4.0",
+      "sourceUrl": "https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation"
+    },
+    "exposicao.html:image:003": {
+      "src": "assets/images/editorial/cena-04-dna.webp",
+      "alt": "Pareamento de bases, OpenStax",
+      "credit": "OpenStax",
+      "license": "CC BY-NC-SA 4.0",
+      "sourceUrl": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+    },
+    "vitrine.html:image:000": {
+      "src": "assets/images/editorial/cena-04-dna.webp",
+      "alt": "Pareamento de bases do DNA, esquema didático OpenStax",
+      "credit": "OpenStax",
+      "license": "CC BY-NC-SA 4.0",
+      "sourceUrl": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids"
+    },
+    "nucleo-01.html:image:000": {
+      "src": "assets/images/corpo-anatomia-openstax.jpg",
+      "alt": "Regiões anatômicas do corpo humano em vistas anterior e posterior",
+      "credit": "OpenStax / Oregon State University; legenda original “Regions of the Human Body”",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/anatomical-terminology/"
+    },
+    "nucleo-01.html:image:001": {
+      "src": "assets/images/corpo-anatomia-openstax.jpg",
+      "alt": "Figura OpenStax representando organismo",
+      "credit": "OpenStax / Oregon State University; legenda original “Regions of the Human Body”",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/anatomical-terminology/"
+    },
+    "nucleo-01.html:image:002": {
+      "src": "assets/images/tecidos-openstax.jpg",
+      "alt": "Figura OpenStax representando tecidos",
+      "credit": "OpenStax / Oregon State University; micrografias cedidas pelos Regents of the University of Michigan Medical School (2012)",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/types-tissues/"
+    },
+    "nucleo-01.html:image:003": {
+      "src": "assets/images/celula-humana-openstax.jpg",
+      "alt": "Figura OpenStax representando célula",
+      "credit": "OpenStax / Oregon State University; legenda original “Prototypical Human Cell”",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/cytoplasm-and-cellular-organelles/"
+    },
+    "nucleo-01.html:image:004": {
+      "src": "assets/images/tecidos-openstax.jpg",
+      "alt": "Quatro tipos básicos de tecido humano em micrografias",
+      "credit": "OpenStax / Oregon State University; micrografias cedidas pelos Regents of the University of Michigan Medical School (2012)",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/types-tissues/"
+    },
+    "nucleo-01.html:image:005": {
+      "src": "assets/images/celula-humana-openstax.jpg",
+      "alt": "Célula humana prototípica com organelas identificadas",
+      "credit": "OpenStax / Oregon State University; legenda original “Prototypical Human Cell”",
+      "license": "CC BY 4.0 (imagens OpenStax conforme a página oficial da edição; verificar exceções específicas)",
+      "sourceUrl": "https://open.oregonstate.education/anatomy2e/chapter/cytoplasm-and-cellular-organelles/"
+    },
+    "nucleo-01.html:image:006": {
+      "src": "assets/images/nucleossomo-openstax.webp",
+      "alt": "Nucleossomo: DNA enrolado em histonas e micrografia eletrônica",
+      "credit": "OpenStax; crédito da micrografia: modification of work by Chris Woodcock",
+      "license": "CC BY-NC-SA 4.0",
+      "sourceUrl": "https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation"
+    },
+    "nucleo-01.html:image:007": {
+      "src": "assets/images/organizacao-cromossomo-openstax.webp",
+      "alt": "Organização do DNA em histonas, nucleossomos, cromatina e cromossomo",
+      "credit": "OpenStax",
+      "license": "CC BY-NC-SA 4.0",
+      "sourceUrl": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+    },
+    "nucleo-01.html:image:008": {
+      "src": "assets/images/cariotipo-openstax.webp",
+      "alt": "Cariótipo humano com cromossomos organizados em pares",
+      "credit": "OpenStax; crédito original: Andreas Blozer et al.",
+      "license": "CC BY-NC-SA 4.0",
+      "sourceUrl": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders"
+    },
+    "nucleo-05.html:image:exposicao": {
+      "src": "assets/images/nucleo-05/n05-exposicao-mesma-dose.svg",
+      "alt": "Duas curvas qualitativas ao longo do tempo: a curva verde atinge um pico mais alto que a roxa e ambas diminuem depois.",
+      "caption": "A mesma dose pode levar a exposições diferentes; as curvas são ilustrativas e não mostram valores medidos."
+    },
+    "nucleo-05.html:image:via": {
+      "src": "assets/images/nucleo-05/n05-via-enzimatica.svg",
+      "alt": "Esquema com A ativo e P pró-fármaco ligados por setas a uma enzima, com menor formação do produto ativo indicada.",
+      "caption": "A enzima participa da transformação do pró-fármaco. A atividade enzimática menor aparece como menor formação do produto ativo."
+    },
+    "nucleo-05.html:image:identidade": {
+      "src": "assets/images/nucleo-05/n05-identidade-clopidogrel.svg",
+      "alt": "Desenho bidimensional da molécula de clopidogrel, com o grupo éster metílico realçado.",
+      "caption": "O clopidogrel chega ao corpo como pró-fármaco; esta é a identidade química do precursor."
+    },
+    "nucleo-05.html:image:comprimidos": {
+      "src": "assets/images/nucleo-05/n05-clopidogrel-comprimidos.jpg",
+      "alt": "Comprimidos rosados de clopidogrel agrupados sobre uma superfície; um comprimido aparece partido ao meio.",
+      "caption": "O mesmo comprimido pode ter efeitos diferentes em pessoas diferentes.",
+      "credit": "Mx. Granger · Wikimedia Commons · CC0 1.0",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Clopidogrel_1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clopidogrel_1.jpg"
+    },
+    "nucleo-05.html:image:circulacao": {
+      "src": "assets/images/nucleo-05/n05-circulacao-hepatica.png",
+      "alt": "Corte esquemático do fígado mostrando a tríade portal, a veia central, o ducto biliar e, em detalhe, o sinusoide hepático com hepatócitos.",
+      "caption": "O sangue vindo do intestino chega ao fígado pela veia porta; no fígado, enzimas participam da transformação do clopidogrel.",
+      "credit": "Gibert-Ramos A. et al. · Wikimedia Commons · CC BY 4.0",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Hepatic_circulation_and_microcirculation.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hepatic_circulation_and_microcirculation.png"
+    },
+    "nucleo-05.html:image:plaquetas": {
+      "src": "assets/images/nucleo-05/n05-plaquetas-aderencia.jpg",
+      "alt": "Quatro imagens de microscopia com escala de 5 micrometros: plaquetas discoides e plaquetas com extensões filopodiais que podem surgir antes da adesão definitiva.",
+      "caption": "Microscopia com escala de 5 µm: à esquerda, plaqueta discoida; à direita, extensões filopodiais que podem aparecer antes da adesão definitiva.",
+      "credit": "Horev M.B. et al., F1000Research 2020, Figura 1B-C · CC BY 4.0 · recorte",
+      "fonte": "https://f1000research.com/articles/9-449/v2",
+      "sourceUrl": "https://f1000research.com/articles/9-449/v2"
+    },
+    "nucleo-05.html:image:cromossomo": {
+      "src": "assets/images/nucleo-05/n05-cromossomo-gene.svg",
+      "alt": "Ilustração de um cromossomo que se abre em uma fita de DNA, com um trecho indicado como gene.",
+      "caption": "Um gene é um trecho de DNA dentro de um cromossomo.",
+      "credit": "Thomas Shafee · Wikimedia Commons · CC BY 4.0",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Chromosome_DNA_Gene.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chromosome_DNA_Gene.svg"
+    },
+    "nucleo-05.html:image:gene": {
+      "src": "assets/images/nucleo-05/n05-gene-nhgri.png",
+      "alt": "Esquema de um gene ao longo do DNA, com éxons e íntrons assinalados e um cromossomo ao lado.",
+      "caption": "Um gene é um trecho de DNA: o esquema mostra éxons e íntrons. Cada pessoa tem duas cópias; pequenas diferenças entre elas são variantes.",
+      "credit": "National Human Genome Research Institute · domínio público",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Gene.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gene.png"
+    },
+    "nucleo-05.html:image:abacavir": {
+      "src": "assets/images/nucleo-05/n05-abacavir-estrutura.png",
+      "alt": "Estrutura química bidimensional da molécula de abacavir, com anel ciclopropílico e grupo hidroxila.",
+      "caption": "Abacavir: o texto associa a variante HLA-B*57:01 a risco aumentado de reação imunológica a este medicamento.",
+      "credit": "Wikimedia Commons · domínio público",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Abacavir_Structural_Formulae.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abacavir_Structural_Formulae.png"
+    },
+    "nucleo-02.html:image:n02-mutacao": {
+      "src": "assets/images/nucleos/n02-codons.svg",
+      "alt": "Quadro de leitura com códons AUG GAA UUU UAA, anticódon antiparalelo e os aminoácidos Met, Glu e Phe; UAA marcado como parada por fator de liberação.",
+      "caption": "O ribossomo lê grupos de três letras do RNA. Cada grupo pode indicar um aminoácido ou o fim da leitura."
+    },
+    "nucleo-06.html:image:n06-ihc": {
+      "src": "assets/images/nucleos/n06-ihc.png",
+      "alt": "Grade de micrografias de controles HER2 0, 1+, 2+ e 3+ sob três condições de imuno-histoquímica.",
+      "caption": "Controles de HER2 mostram que o sinal depende também do processamento da amostra."
+    },
+    "nucleo-07.html:image:n07-transcricao": {
+      "src": "assets/images/nucleos/n07-transcricao.png",
+      "alt": "Ilustração do núcleo de uma célula com DNA sendo transcrito.",
+      "caption": "Ouvir os genes em atividade significa observar quais trechos estão sendo lidos."
+    },
+    "nucleo-07.html:image:n07-traducao": {
+      "src": "assets/images/nucleos/n07-traducao.png",
+      "alt": "Ilustração de RNA e proteína na síntese de proteínas.",
+      "caption": "Proteínas e sinais são camadas diferentes da leitura do genoma."
+    },
+    "nucleo-07.html:image:n07-microbioma": {
+      "src": "assets/images/nucleos/n07-microbioma.png",
+      "alt": "Ilustração de microrganismos ao redor de uma silhueta humana.",
+      "caption": "O microbioma participa das camadas que influenciam a resposta do organismo."
+    },
+    "nucleo-10.html:image:n10-organoide": {
+      "src": "assets/images/nucleos/n10-organoide.jpg",
+      "alt": "Placa com diversos organoides renais corados em diferentes cores.",
+      "caption": "Organoides em placa de testes: modelos que guardam parte da arquitetura do tecido."
+    },
+    "nucleo-01.html:image:m44-n01-dna": {
+      "src": "assets/images/nucleos/n01-dna.png",
+      "alt": "Ilustração de uma dupla hélice de DNA com pares de bases coloridos.",
+      "caption": "DNA é a molécula que guarda instruções; sua sequência é muito parecida entre todas as pessoas."
+    },
+    "nucleo-01.html:image:m44-n01-cromossomo": {
+      "src": "assets/images/nucleos/n01-cromossomo.png",
+      "alt": "Ilustração de um cromossomo com DNA desenrolado em uma fita.",
+      "caption": "O DNA se enrola em proteínas e se compacta. O desenho liga a dupla hélice à forma condensada de um cromossomo."
+    },
+    "nucleo-02.html:image:n02-hbs": {
+      "src": "assets/images/nucleos/n02-hbs.svg",
+      "alt": "Síntese autoral de campos de registro público para HBB HbS rs334: gene/variante, transcrito, sequência codificante c.20A>T, proteína p.Glu7Val e condição Hb SS; classificação patogênica atribuída à relação variante-condição.",
+      "caption": "A variante HBB associada à hemoglobina S troca um aminoácido. O efeito clínico depende de outras variantes e do contexto."
+    },
+    "nucleo-02.html:image:n02-hemacia": {
+      "src": "assets/images/nucleos/n02-hemacia.jpg",
+      "alt": "Uma hemácia alongada em forma de foice entre hemácias arredondadas.",
+      "caption": "Em um esfregaço de sangue, a hemácia alongada contrasta com as células arredondadas ao redor."
+    },
+    "nucleo-02.html:image:n02-linhagens": {
+      "src": "assets/images/nucleos/n02-linhagens.svg",
+      "alt": "Esquema de três etapas em que células de uma linhagem se tornam mais frequentes.",
+      "caption": "As proporções das linhagens tumorais podem mudar ao longo do tempo. Uma biópsia registra a amostra e o momento da coleta."
+    },
+    "nucleo-03.html:image:n03-micropipeta": {
+      "src": "assets/images/nucleos/n03-micropipeta.jpg",
+      "alt": "Pesquisadora transfere líquido com uma micropipeta em uma bancada de laboratório.",
+      "caption": "Uma micropipeta transfere pequenos volumes. É um dos instrumentos usados no preparo das amostras antes da leitura do DNA."
+    },
+    "nucleo-03.html:image:n03-biblioteca": {
+      "src": "assets/images/nucleos/n03-biblioteca.svg",
+      "alt": "Três cartões: DNA extraído, fragmentos e biblioteca com adaptadores nas pontas; a legenda explica que adaptadores não são variantes do genoma.",
+      "caption": "Antes de sequenciar, o laboratório escolhe o material e prepara os fragmentos. A qualidade dessa etapa limita o que o exame pode dizer."
+    },
+    "nucleo-03.html:image:n03-equipamento": {
+      "src": "assets/images/nucleos/n03-equipamento.jpg",
+      "alt": "Analisador genético ABI PRISM 3100 sobre bancada de laboratório.",
+      "caption": "Este equipamento lê DNA por eletroforese capilar. Outras plataformas leem muitas moléculas em paralelo."
+    },
+    "nucleo-03.html:image:n03-alinhamento": {
+      "src": "assets/images/nucleos/n03-alinhamento.svg",
+      "alt": "Duas sequências curtas idênticas nos primeiros caracteres e divergentes nas bases finais, alinhadas a uma referência; a extensão favorece um dos locais neste modelo sem erros.",
+      "caption": "Uma leitura curta pode se encaixar em mais de um lugar. Neste exemplo, as bases finais permitem distinguir os dois locais."
+    },
+    "nucleo-04.html:image:n04-marcador": {
+      "src": "assets/images/nucleos/n04-marcador.svg",
+      "alt": "Esquema do estudo CAST com histórico, randomização, comparação com placebo e resultado clínico separado do resultado eletrocardiográfico.",
+      "caption": "Melhorar um marcador não garante melhora clínica. A relação precisa ser testada."
+    },
+    "nucleo-07.html:image:n07-diferenciacao": {
+      "src": "assets/images/nucleos/n07-diferenciacao.svg",
+      "alt": "Duas células com o mesmo desenho de DNA no núcleo, mas conjuntos diferentes de pontos de proteínas ao redor.",
+      "caption": "Células com o mesmo DNA podem usar partes diferentes das instruções."
+    },
+    "nucleo-07.html:image:n07-cromatina": {
+      "src": "assets/images/nucleos/n07-cromatina.svg",
+      "alt": "Duas fitas de DNA com pequenas marcas; à esquerda a região aparece acessível, à direita fechada com linhas de compactação.",
+      "caption": "Marcas epigenéticas alteram o uso do DNA sem alterar a sequência. O efeito depende do tecido."
+    },
+    "nucleo-07.html:image:n07-camadas": {
+      "src": "assets/images/nucleos/n07-camadas.svg",
+      "alt": "Cinco círculos sobrepostos — genoma, idade, ambiente, hábitos e histórico — com rótulo central 'risco estimado'.",
+      "caption": "A avaliação individualizada de risco combina camadas e mantém incertezas visíveis."
+    },
+    "nucleo-08.html:image:n08-pipeline": {
+      "src": "assets/images/nucleos/n08-pipeline.svg",
+      "alt": "Cinco caixas ligadas por setas: Qualidade, Alinhamento, Variantes, Anotação e Revisão, cada uma com uma linha 'parâmetros'.",
+      "caption": "Transformar leitura bruta em informação exige etapas documentadas."
+    },
+    "nucleo-08.html:image:n08-radiografia": {
+      "src": "assets/images/nucleos/n08-radiografia.jpg",
+      "alt": "Radiografia frontal de tórax com pulmões, costelas, coração e marcas de lateralidade.",
+      "caption": "Radiografia normal que exemplifica o tipo de entrada de um classificador. As marcas no topo mostram que a imagem contém informações além da anatomia. Esta imagem não integra o estudo citado."
+    },
+    "nucleo-09.html:image:n09-familia": {
+      "src": "assets/images/nucleos/n09-familia.svg",
+      "alt": "Ponto central 'resultado' com linhas para parentes, profissionais, pesquisadores e sistema de saúde.",
+      "caption": "Um resultado genético pode informar outras pessoas. Finalidade e acesso precisam ser explicitados."
+    },
+    "nucleo-09.html:image:n09-consulta": {
+      "src": "assets/images/nucleos/n09-consulta.jpg",
+      "alt": "Médico aponta para uma radiografia diante de duas pessoas sentadas à mesa.",
+      "caption": "Consulta ilustrativa. Uma conversa sobre exames dá espaço para perguntar o que será investigado, quem poderá acessar o resultado e quais serão os próximos passos."
+    },
+    "nucleo-09.html:image:n09-acesso": {
+      "src": "assets/images/nucleos/n09-acesso.svg",
+      "alt": "Mapa esquemático com área urbana densa e área remota pontuada, ligadas a um laboratório central por linhas de espessuras diferentes.",
+      "caption": "Acesso desigual transforma uma ferramenta útil em provedora de desigualdade."
+    },
+    "nucleo-10.html:image:n10-coleta": {
+      "src": "assets/images/nucleos/n10-coleta.jpg",
+      "alt": "Profissional com luvas usa um tubo para coletar sangue de uma veia do braço.",
+      "caption": "A coleta fornece a amostra. Depois, o laboratório pode procurar, entre os fragmentos de DNA livres no plasma, sinais compatíveis com a origem tumoral."
+    },
+    "feira.html:image:bancada": {
+      "src": "assets/images/nucleos/n03-micropipeta.jpg",
+      "alt": "Pesquisadora manuseia uma micropipeta na bancada",
+      "caption": "Pesquisa em laboratório · Rhoda Baer / NCI, domínio público. Fotografia de acervo."
+    },
+    "feira.html:image:amostras": {
+      "src": "assets/images/atlas-book/ch3-amostras.svg",
+      "alt": "Esquema de coleta e preparo de amostras",
+      "caption": "Coleta e preparo de amostras · esquema original do Atlas"
+    },
+    "videos.html:image:acervo": {
+      "src": "assets/images/nucleos/n10-organoide.jpg",
+      "alt": "Microscopia de organoides renais em placa, com marcações fluorescentes",
+      "caption": "Imagem do acervo científico · organoides renais, NCATS / NIH"
+    },
+    "vitrine.html:image:capa": {
+      "src": "assets/images/atlas-book/resgate-1bna.webp",
+      "alt": "Representação da dupla hélice do DNA a partir de coordenadas experimentais",
+      "caption": "Estrutura do DNA · modelo do Atlas com dados do PDB 1BNA"
+    },
+    "vitrine.html:image:fontes": {
+      "src": "assets/images/atlas-book/ch4-decisao.svg",
+      "alt": ""
+    },
+    "index.html:image:atual:01": {
+      "src": "assets/images/web/fluorescent-cells.webp",
+      "alt": ""
+    },
+    "index.html:image:atual:02": {
+      "src": "assets/images/atlas/dna-ribbon.svg",
+      "alt": ""
+    },
+    "index.html:image:atual:03": {
+      "src": "assets/images/atlas/cell-plate.svg",
+      "alt": "Prancha editorial de uma célula humana com núcleo, nucléolo, mitocôndrias, retículo e vesículas"
+    },
+    "index.html:image:atual:04": {
+      "src": "assets/images/corpo-anatomia-openstax.jpg",
+      "alt": "Esquema de anatomia do corpo humano, OpenStax"
+    },
+    "index.html:image:atual:05": {
+      "src": "assets/images/celula-humana-openstax.jpg",
+      "alt": "Esquema didático de célula humana com organelas, OpenStax"
+    },
+    "index.html:image:atual:06": {
+      "src": "assets/images/nucleossomo-openstax.webp",
+      "alt": "Nucleossomo e micrografia de cromatina, OpenStax"
+    },
+    "index.html:image:atual:07": {
+      "src": "assets/images/corpo-anatomia-openstax.jpg",
+      "alt": "Esquema de anatomia do corpo humano, OpenStax"
+    },
+    "index.html:image:atual:08": {
+      "src": "assets/images/celula-humana-openstax.jpg",
+      "alt": "Esquema didático de célula humana com organelas, OpenStax"
+    },
+    "index.html:image:atual:09": {
+      "src": "assets/images/nucleossomo-openstax.webp",
+      "alt": "Nucleossomo e micrografia de cromatina, OpenStax"
+    },
+    "index.html:percurso:nucleo-02": {
+      "src": "assets/images/nucleos/n02-hemacia.jpg",
+      "alt": "Uma hemácia alongada em forma de foice entre hemácias arredondadas.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-03": {
+      "src": "assets/images/nucleos/n03-equipamento.jpg",
+      "alt": "Analisador genético ABI PRISM 3100 sobre bancada de laboratório.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-04": {
+      "src": "assets/images/nucleos/n04-marcador.svg",
+      "alt": "Esquema do estudo CAST com histórico, randomização, comparação com placebo e resultado clínico separado do resultado eletrocardiográfico.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-05": {
+      "src": "assets/images/nucleo-05/n05-clopidogrel-comprimidos.jpg",
+      "alt": "Comprimidos rosados de clopidogrel agrupados sobre uma superfície; um comprimido aparece partido ao meio.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-06": {
+      "src": "assets/images/nucleos/n06-ihc.png",
+      "alt": "Grade de micrografias de controles HER2 0, 1+, 2+ e 3+ sob três condições de imuno-histoquímica.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-07": {
+      "src": "assets/images/nucleos/n07-microbioma.png",
+      "alt": "Ilustração de microrganismos ao redor de uma silhueta humana.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-08": {
+      "src": "assets/images/nucleos/n08-pipeline.svg",
+      "alt": "Cinco caixas ligadas por setas: Qualidade, Alinhamento, Variantes, Anotação e Revisão, cada uma com uma linha 'parâmetros'.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-09": {
+      "src": "assets/images/nucleos/n09-consulta.jpg",
+      "alt": "Médico aponta para uma radiografia diante de duas pessoas sentadas à mesa.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:percurso:nucleo-10": {
+      "src": "assets/images/nucleos/n10-organoide.jpg",
+      "alt": "Placa com diversos organoides renais corados em diferentes cores.",
+      "fit": "contain",
+      "zoom": 1
+    },
+    "index.html:image:atual:10": {
+      "src": "assets/images/previews/corpo-anatomia-openstax-640.webp",
+      "alt": "Anatomia do corpo humano, OpenStax"
+    },
+    "index.html:image:atual:11": {
+      "src": "assets/images/previews/tecidos-openstax-640.webp",
+      "alt": "Tipos de tecido humano, OpenStax"
+    },
+    "index.html:image:atual:12": {
+      "src": "assets/images/previews/celula-humana-openstax-640.webp",
+      "alt": "Célula humana com organelas, OpenStax"
+    },
+    "index.html:image:atual:13": {
+      "src": "assets/images/nucleossomo-openstax.webp",
+      "alt": "Nucleossomo e cromatina, OpenStax"
+    },
+    "index.html:image:atual:14": {
+      "src": "assets/images/pareamento-bases-openstax.webp",
+      "alt": "Pareamento de bases do DNA, OpenStax"
+    },
+    "index.html:image:atual:15": {
+      "src": "assets/images/atlas/dna-ribbon.svg",
+      "alt": ""
+    },
+    "index.html:image:atual:16": {
+      "src": "assets/images/web/t-cell.webp",
+      "alt": "Micrografia eletrônica de um linfócito T humano, com superfície irregular"
+    },
+    "index.html:image:atual:17": {
+      "src": "assets/images/web/fluorescent-cells.webp",
+      "alt": "Células endoteliais em fluorescência: núcleos em azul, microtúbulos em verde e actina em vermelho"
+    },
+    "index.html:image:atual:18": {
+      "src": "assets/images/web/cella-nucleo-actina.webp",
+      "alt": "Células com núcleos em azul, mitocôndrias em verde e citoesqueleto de actina em vermelho"
+    },
+    "index.html:image:atual:19": {
+      "src": "assets/images/web/cariotipo-nih.webp",
+      "alt": "Cariótipo humano masculino com os pares de cromossomos após bandeamento G"
+    },
+    "exposicao.html:image:atual:05": {
+      "src": "assets/images/atlas-book/fig-dna-modelo.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:06": {
+      "src": "assets/images/atlas-book/ch2-transcricao.svg",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:07": {
+      "src": "assets/images/atlas-book/nigms-3670.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:08": {
+      "src": "assets/images/atlas-book/resgate-ihc-fhl2.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:09": {
+      "src": "assets/images/atlas-book/img-pharmacogenomics.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:10": {
+      "src": "assets/images/atlas-book/img-gene-therapy.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:11": {
+      "src": "assets/images/atlas-book/img-microbiome.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:12": {
+      "src": "assets/images/atlas-book/esquema-8-1.svg",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:13": {
+      "src": "assets/images/atlas-book/img-genetic-discrimination.webp",
+      "alt": "Figura do núcleo"
+    },
+    "exposicao.html:image:atual:14": {
+      "src": "assets/images/atlas-book/img-stem-cell.webp",
+      "alt": "Figura do núcleo"
+    },
+    "nucleo-01.html:image:atual:12": {
+      "src": "assets/images/atlas/plates/scale.svg",
+      "alt": "Prancha didática: DNA: como uma estrutura material conserva uma sequência"
+    },
+    "nucleo-01.html:image:atual:13": {
+      "src": "assets/images/atlas-book/resgate-1bna.webp",
+      "alt": "Modelo molecular da dupla hélice de DNA"
+    },
+    "nucleo-01.html:image:atual:14": {
+      "src": "assets/images/atlas/plates/chromatin.svg",
+      "alt": "Prancha didática: Cromatina e cromossomos: conservar, acessar e distribuir o DNA"
+    },
+    "nucleo-01.html:image:atual:15": {
+      "src": "assets/images/atlas/plates/central-dogma.svg",
+      "alt": "Prancha didática: Genes, loci e alelos: relacionar sequência, produto e contexto"
+    }
+  },
+  "theme": {
+    "paper": "#F7F5EE",
+    "ink": "#142D28",
+    "green": "#154D40",
+    "green2": "#276B56",
+    "sage": "#DCE9D1",
+    "mint": "#DCE9D1",
+    "atlasPaper": "#f4f0e4",
+    "atlasPaperDeep": "#e9e3d2",
+    "atlasPaperLight": "#fbf8ef",
+    "atlasInk": "#102a24",
+    "atlasGreen": "#14503f",
+    "atlasGreenBright": "#1f7a5a",
+    "atlasSage": "#d8e4cf",
+    "atlasSageSoft": "#e7ebdd",
+    "atlasVermillion": "#b84a2f",
+    "atlasAmber": "#c98a3c",
+    "atlasLine": "#d5d8c9",
+    "atlasMuted": "#55655e"
+  },
+  "blocks": [],
+  "_m4_migration": {
+    "nucleo-05.html": {
+      "motivo": "R2 corrigida; leitura ilustrada contínua. Chaves legadas preservadas por compatibilidade.",
+      "chaves_legadas_preservadas": [
+        "nucleo-05.html:part:1:title",
+        "nucleo-05.html:part:1:p:0",
+        "nucleo-05.html:part:2:title",
+        "nucleo-05.html:part:2:p:0",
+        "nucleo-05.html:part:3:title",
+        "nucleo-05.html:part:3:p:0",
+        "nucleo-05.html:lab:0:result",
+        "nucleo-05.html:lab:0:explanation",
+        "nucleo-05.html:lab:1:result",
+        "nucleo-05.html:lab:1:explanation",
+        "nucleo-05.html:lab:2:result",
+        "nucleo-05.html:lab:2:explanation",
+        "nucleo-05.html:lab:title",
+        "nucleo-05.html:lab:prompt",
+        "nucleo-05.html:take"
+      ]
+    }
+  },
+  "_m4_1_migration": {
+    "nucleo-05.html": {
+      "composicoes": "abertura expandida; três momentos no caminho; gráfico panorâmico; decisão e mecanismos como componentes editoriais; conclusão antes dos aprofundamentos.",
+      "pendencia_visual": "Figura verificada de variante CYP2C19 → enzima → metabólito ativo; representação anterior removida por ser insuficiente.",
+      "notacao": "Alelos *1, *2, *3 e *17 preservados com código inline."
+    }
+  },
+  "_m4_2_migration": {
+    "nucleo-05.html": {
+      "slots": [
+        "05-A",
+        "05-B",
+        "05-C",
+        "05-D"
+      ],
+      "regra": "Slots data-state='pending' permanecem ocultos; nenhum placeholder visível na versão pública.",
+      "especificacoes": "docs/M4-2-ESPECIFICACOES-VISUAIS.md",
+      "correcoes": "m6-shell removido; float eliminado; prancha limitada; abertura e sumário reduzidos no celular; ponte encurtada; afirmação sobre coágulos atenuada."
+    }
+  },
+  "_m4_3_migration": {
+    "nucleo-05.html": {
+      "metodologia": "conceitos visualizados individualmente; imagens reais e licenciadas posicionadas junto ao parágrafo que explicam",
+      "integradas": [
+        "abacavir",
+        "circulacao",
+        "comprimidos",
+        "cromossomo",
+        "gene",
+        "plaquetas"
+      ],
+      "manifesto": "docs/M4-3-MANIFESTO-IMAGENS.md",
+      "slots": "Slots A–D permanecem pendentes para as cenas específicas; as imagens novas são complementares."
+    }
+  }
+}
